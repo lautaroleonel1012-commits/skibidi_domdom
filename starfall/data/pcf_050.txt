@@ -1,0 +1,1 @@
+return {["3daac3a8-4e4d-4599-a100-28bdf111aa85"]={["material"]="particle/ring_refract",["rate"]=10,["burst"]=0,["life"]=1,["size"]=10,["alpha"]=255,["children"]=false}}

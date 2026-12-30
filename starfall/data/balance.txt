@@ -1,0 +1,78 @@
+-- New balance values. Units are Source units and seconds.
+local tiers = {
+    light   = {health=90,   walk=105, run=210, jump=42, regen=0},
+    regular = {health=160,  walk=85,  run=175, jump=40, regen=0},
+    veteran = {health=300,  walk=90,  run=190, jump=42, regen=1},
+    heavy   = {health=560,  walk=65,  run=140, jump=0,  regen=2},
+    boss    = {health=1050, walk=55,  run=115, jump=0,  regen=3}
+}
+
+-- Sustained flight candidates identified in the original Lua.
+-- Short dodge velocities alone do not enable flight.
+local flyers = {
+    npc_drg_heli_rocket_toilet=true,
+    npc_drg_jetpack_laser_toilet=true,
+    npc_drg_skibidi_tri_acid_heli=true,
+    npc_drg_skibiditoilet_arcticheli=true,
+    npc_drg_skibiditoilet_bomber=true,
+    npc_drg_skibiditoilet_bomber_big=true,
+    npc_drg_skibiditoilet_flyingparasite=true,
+    npc_drg_skibiditoilet_flyingsaw=true,
+    npc_drg_skibiditoilet_heli=true,
+    npc_drg_speaker_heli=true
+}
+
+-- Edit individual classes here. Setting flight=false disables flight.
+local overrides = {
+    -- ["npc_drg_jetpack_laser_toilet"] = {health=300, flight=true, flightSpeed=205},
+}
+
+-- Limits keep large models playable even when their native strides are huge.
+local caps = {
+    light={180, 320}, regular={180, 300}, veteran={200, 340},
+    heavy={200, 320}, boss={180, 300}
+}
+local function boundedSpeed(value, baseline, confidence, lo, hi)
+    local weight = confidence == "high" and 1 or 0.65
+    local n = baseline * (1 - weight) + value * weight
+    return math.max(lo, math.min(hi, math.floor(n / 5 + 0.5) * 5))
+end
+
+local function contains(s, words)
+    for _, word in ipairs(words) do
+        if s:find(word, 1, true) then return true end
+    end
+    return false
+end
+
+local function resolve(class, name, motion)
+    local label = string.lower(class .. " " .. (name or ""))
+    local tier = "regular"
+    if contains(label, {"titan", "god", "boss", "gman", "king"}) then tier = "boss"
+    elseif contains(label, {"giant", "mech", "tripod", "heavy", "juggernaut", "bomber", "heli", "tank"}) then tier = "heavy"
+    elseif contains(label, {"upgr", "elite", "astro", "mk2", "mk3", "mk4", "critical"}) then tier = "veteran"
+    elseif contains(label, {"small", "tiny", "mini", "crab", "parasite", "headcrab"}) then tier = "light" end
+    local result = {}
+    for k, v in pairs(tiers[tier]) do result[k] = v end
+    result.tier = tier
+    result.flight = flyers[class] == true
+    result.flightSpeed = tier == "heavy" and 150 or tier == "boss" and 135 or 200
+    result.verticalSpeed = 100
+    result.hoverHeight = 85
+    result.maxAltitude = 180
+    if motion and not result.flight then
+        local limit = caps[tier]
+        if motion.walk then
+            result.walk = boundedSpeed(motion.walk, result.walk, motion.walkConfidence, 35, limit[1])
+        end
+        if motion.run then
+            result.run = boundedSpeed(motion.run, result.run, motion.runConfidence, 75, limit[2])
+        end
+        result.run = math.min(limit[2], math.max(result.run, math.ceil(result.walk * 1.2 / 5) * 5))
+    end
+    for k, v in pairs(overrides[class] or {}) do result[k] = v end
+    if result.flight then result.jump = 0 end
+    return result
+end
+
+return {resolve=resolve}

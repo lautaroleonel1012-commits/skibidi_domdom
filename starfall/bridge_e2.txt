@@ -1,0 +1,19 @@
+@name SHKIBIDI PAC downloader
+@inputs Owner:entity LoadUrl:string ModelPath:string Stage:number Serial:number
+@outputs LastSerial:number
+@persist LoaderId:string
+
+# Select the PAC3 Model part used for downloads and copy its global ID.
+if (first()) {
+    LoaderId = ""
+    LastSerial = Serial
+}
+
+if (Serial != LastSerial) {
+    LastSerial = Serial
+    if (Owner:isValid() & Owner == owner()) {
+        if (Stage == 1 & LoaderId != "" & LoadUrl != "") {
+            pacSetKeyValue(Owner, LoaderId, "Model", LoadUrl)
+        }
+    }
+}

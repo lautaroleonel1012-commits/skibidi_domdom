@@ -1,0 +1,42 @@
+# SHKIBIDI para StarfallEx
+
+El chip incluye 124 perfiles, un selector visual y una simulación básica. PAC3 y E2 se usan para solicitar las descargas. Los modelos remotos se muestran mediante hologramas de Starfall desde la ruta de caché registrada en los índices.
+
+## Preparación
+
+1. Instalá StarfallEx, Wiremod y PAC3. El servidor debe permitir las funciones de Starfall utilizadas, las solicitudes HTTP y las descargas de PAC3. Para las imágenes del menú, también debe permitir `raw.githubusercontent.com` en la lista de dominios de imágenes de Starfall.
+2. Abrí `main.txt` como chip compartido y conservá la carpeta `data` junto al archivo.
+3. En el editor de PAC3 creá un grupo con una pieza **Model**. Podés usar inicialmente `models/props_c17/FurnitureFridge001a.mdl`. La pieza debe permanecer activa para recibir las URL.
+4. Seleccioná esa pieza Model y usá **Tools → copy global id**. Pegá el valor copiado entre las comillas de `LoaderId` en `bridge_e2.txt`. Guardá y compartí el outfit con el mismo propietario que los chips.
+5. Pegá `bridge_e2.txt` en un chip Expression 2. Conectá las salidas de Starfall a las entradas homónimas **Owner, LoadUrl, ModelPath, Stage y Serial**. El puente solo cambia el campo Model cuando recibe una URL de descarga. ModelPath se conserva para compatibilidad con las conexiones.
+6. Comprobá con otro cliente que PAC3 descargue el ZIP y que la ruta de caché del índice coincida con la creada en su equipo.
+
+No hace falta crear una segunda pieza Model ni copiar otro ID. Si querés evitar ver el modelo de descarga, reducí su escala en PAC3 y comprobá que siga descargando. El ID pertenece a la pieza guardada en tu outfit. Si la recreás, copiá el ID nuevo.
+
+## Selector
+
+Escribí `/shk menu` en el chat para abrir o cerrar el HUD. Elegí una tarjeta, pulsá **Aplicar perfil** y después **Crear NPC** o **Controlar**. **Soltar** termina el control y **Retirar** elimina el NPC activo. Las tarjetas sin imagen muestran un marcador. Si falla la descarga de imágenes, los nombres siguen disponibles.
+
+También siguen disponibles los comandos `/shk select 12`, `/shk spawn`, `/shk possess`, `/shk release`, `/shk remove`, `/shk primary`, `/shk secondary`, `/shk special`, `/shk retry`, `/shk fx`, `/shk fly` y `/shk stats`.
+
+En control, las teclas originales de ataque principal, secundario y recarga activan las acciones disponibles. El vuelo se activa con `/shk fly` en perfiles voladores. El chip intenta restaurar el color y modo de render del jugador al salir del control. Ocultar el modelo del jugador requiere permisos de Starfall.
+
+## Descargas y límites
+
+Los índices publicados contienen las rutas de caché y las URL de los ZIP. El chip intenta actualizarlos por HTTP y conserva sus datos incluidos como respaldo. PAC3 no confirma la finalización de la descarga al chip. El prototipo espera 12 segundos antes de solicitar el modelo y permite reintentar con `/shk retry`. La disponibilidad de los modelos, materiales y animaciones depende de cada cliente y de que los índices coincidan con los ZIP publicados.
+
+Para modelos remotos, el servidor usa un cuerpo de apoyo para el NextBot y los clientes intentan mostrar el holograma. La colisión del cuerpo de apoyo puede diferir del modelo visible. La entrada Wire **Ghost** permite ocultar ese cuerpo. Si los permisos o la caché impiden crear el holograma, revisá el cliente antes de activar Ghost.
+
+## Datos y alcance
+
+- `data/balance.txt` contiene los valores nuevos de vida, movimiento, salto y vuelo.
+- `data/behaviors.txt` permite ajustar acciones por clase.
+- `data/menu_images.txt` relaciona clases con imágenes de `materials/entities`.
+- `audit.json` registra la extracción de perfiles.
+- `tools/prepare_starfall.js` regenera perfiles y recetas desde el addon.
+
+La IA y los efectos son aproximaciones. Las habilidades personalizadas y las transformaciones complejas de DrGBase siguen pendientes de adaptación. Los efectos se reconstruyen con sprites a partir de algunos valores KV2. Los perfiles con recursos ausentes conservan esas limitaciones.
+
+El PCF de `npc_drg_skbt_juggernautastrov2` se cambió localmente a `drg_speakerman_upgr_of.pcf`. Sus nombres de sistemas originales no aparecen en el índice de ese PCF, por lo que todavía requieren revisión. Pochitay se conserva.
+
+Para probar, verificá el selector, una descarga y un modelo desde un segundo cliente. Confirmá las conexiones Wire, los permisos, la restauración del jugador y la compilación del E2.

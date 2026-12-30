@@ -1,0 +1,879 @@
+{
+  "classes": 124,
+  "definitions": 1949,
+  "recipesWithMaterial": 1755,
+  "pcfFiles": 70,
+  "classesWithModels": 114,
+  "classesWithEffects": 94,
+  "missingRecipes": [],
+  "profiles": [
+    {
+      "class": "npc_drg_ pochitay",
+      "models": 1,
+      "matchedModels": 0,
+      "effects": 2,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_antlion",
+      "models": 1,
+      "matchedModels": 0,
+      "effects": 0,
+      "customHooks": 10
+    },
+    {
+      "class": "npc_drg_camera_woman_skibidi",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 3,
+      "customHooks": 15
+    },
+    {
+      "class": "npc_drg_cameraman_apc",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 4,
+      "customHooks": 12
+    },
+    {
+      "class": "npc_drg_cameraman_cameraman",
+      "models": 2,
+      "matchedModels": 2,
+      "effects": 2,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_cameraman_cameraman_crookback",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 3,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_cameraman_cameraman_crookback_rpg",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 6,
+      "customHooks": 15
+    },
+    {
+      "class": "npc_drg_cameraman_headphones",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_cameraman_mechaboss",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 3,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_cameraman_mechaboss_upgr",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 8,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_cameraman_mechaboss_upgr_v2",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 8,
+      "customHooks": 15
+    },
+    {
+      "class": "npc_drg_cameraman_speaker_spider",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_cameraman_tripod",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 3,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_cameramanoriginal_skibiditoilet",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 0,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_cameramanscientist",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 0,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_cameraplungersman",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 0,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_cameraplungersman_upgrade",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_dark_boombox_man",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_defensive_toilet",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 5,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_gman_skibidi_upg2.0",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 5,
+      "customHooks": 18
+    },
+    {
+      "class": "npc_drg_headcrab",
+      "models": 1,
+      "matchedModels": 0,
+      "effects": 0,
+      "customHooks": 9
+    },
+    {
+      "class": "npc_drg_heli_rocket_toilet",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_jetpack_laser_toilet",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 5,
+      "customHooks": 15
+    },
+    {
+      "class": "npc_drg_skbt_astodetainer",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 5,
+      "customHooks": 16
+    },
+    {
+      "class": "npc_drg_skbt_cameraman_charged",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 16,
+      "customHooks": 16
+    },
+    {
+      "class": "npc_drg_skbt_darkspeakerman",
+      "models": 1,
+      "matchedModels": 0,
+      "effects": 5,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_skbt_djy_upgr",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 13,
+      "customHooks": 19
+    },
+    {
+      "class": "npc_drg_skbt_gman_shield",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 12,
+      "customHooks": 16
+    },
+    {
+      "class": "npc_drg_skbt_jacksontoilet",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 3,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_skbt_juggernautastrov2",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 9,
+      "customHooks": 16
+    },
+    {
+      "class": "npc_drg_skbt_laser_09",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 7,
+      "customHooks": 16
+    },
+    {
+      "class": "npc_drg_skbt_scientist_upgr_small",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 6,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_skbt_scientist_upgr_small_mech",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 7,
+      "customHooks": 17
+    },
+    {
+      "class": "npc_drg_skbt_scimech_lasers",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 8,
+      "customHooks": 17
+    },
+    {
+      "class": "npc_drg_skbt_tvtitan_upgr",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 4,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_skib_glitch_cameramanplungersman",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 7,
+      "customHooks": 16
+    },
+    {
+      "class": "npc_drg_skib_glitch_cameramanplungersman_calm",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 7,
+      "customHooks": 15
+    },
+    {
+      "class": "npc_drg_skibidi_acidbarrel",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 3,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_skibidi_bombtank",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 15
+    },
+    {
+      "class": "npc_drg_skibidi_buzzsawgod",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 15
+    },
+    {
+      "class": "npc_drg_skibidi_dj",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 1,
+      "customHooks": 12
+    },
+    {
+      "class": "npc_drg_skibidi_gman_mk2",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 6,
+      "customHooks": 18
+    },
+    {
+      "class": "npc_drg_skibidi_gman_mk3",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 6,
+      "customHooks": 18
+    },
+    {
+      "class": "npc_drg_skibidi_gman_upgr",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 5,
+      "customHooks": 16
+    },
+    {
+      "class": "npc_drg_skibidi_gman_upgr_broken",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 5,
+      "customHooks": 16
+    },
+    {
+      "class": "npc_drg_skibidi_gman_upgr_mk4",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 6,
+      "customHooks": 16
+    },
+    {
+      "class": "npc_drg_skibidi_mafiaspider",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 7,
+      "customHooks": 16
+    },
+    {
+      "class": "npc_drg_skibidi_scientist_supgr",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 11,
+      "customHooks": 17
+    },
+    {
+      "class": "npc_drg_skibidi_scientist_upgr",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 5,
+      "customHooks": 17
+    },
+    {
+      "class": "npc_drg_skibidi_tri_acid_heli",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_skibidi_tv_woman",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 3,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_skibidi_tvman",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 1,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_skibidi_tvman_knife",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 1,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_skibidi_tvman_large",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_skibidibathtub_upgade",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 5,
+      "customHooks": 12
+    },
+    {
+      "class": "npc_drg_skibidit_oven",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 3,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_skibiditoilet",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 0,
+      "customHooks": 12
+    },
+    {
+      "class": "npc_drg_skibiditoilet_3head",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 0,
+      "customHooks": 12
+    },
+    {
+      "class": "npc_drg_skibiditoilet_andrew",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 0,
+      "customHooks": 12
+    },
+    {
+      "class": "npc_drg_skibiditoilet_arcticheli",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 3,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_skibiditoilet_astro_v1",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 9,
+      "customHooks": 19
+    },
+    {
+      "class": "npc_drg_skibiditoilet_bomber",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 3,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_skibiditoilet_bomber_big",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_skibiditoilet_bonesaw",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 0,
+      "customHooks": 12
+    },
+    {
+      "class": "npc_drg_skibiditoilet_boney",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 16
+    },
+    {
+      "class": "npc_drg_skibiditoilet_boombox_bike",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_skibiditoilet_bulldozer",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 0,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_skibiditoilet_bulldozer_mod",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 1,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_skibiditoilet_butcher",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 15
+    },
+    {
+      "class": "npc_drg_skibiditoilet_cameragunnerrrg",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 8,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_skibiditoilet_cameraman_crookback_ranged",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 5,
+      "customHooks": 18
+    },
+    {
+      "class": "npc_drg_skibiditoilet_cameraman_ranged",
+      "models": 2,
+      "matchedModels": 2,
+      "effects": 5,
+      "customHooks": 18
+    },
+    {
+      "class": "npc_drg_skibiditoilet_chicken",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 0,
+      "customHooks": 12
+    },
+    {
+      "class": "npc_drg_skibiditoilet_claw",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 0,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_skibiditoilet_clawboss",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 0,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_skibiditoilet_cop",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 0,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_skibiditoilet_crazybald",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 0,
+      "customHooks": 12
+    },
+    {
+      "class": "npc_drg_skibiditoilet_erectus",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 18
+    },
+    {
+      "class": "npc_drg_skibiditoilet_female",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 0,
+      "customHooks": 12
+    },
+    {
+      "class": "npc_drg_skibiditoilet_firebreather",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 16
+    },
+    {
+      "class": "npc_drg_skibiditoilet_flashlightcritical",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 8,
+      "customHooks": 12
+    },
+    {
+      "class": "npc_drg_skibiditoilet_flyingparasite",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 17
+    },
+    {
+      "class": "npc_drg_skibiditoilet_flyingsaw",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 3,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_skibiditoilet_giantgman",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 3,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_skibiditoilet_glitchy",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 6,
+      "customHooks": 19
+    },
+    {
+      "class": "npc_drg_skibiditoilet_gman",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 1,
+      "customHooks": 15
+    },
+    {
+      "class": "npc_drg_skibiditoilet_heli",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 1,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_skibiditoilet_hydra",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 6,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_skibiditoilet_mafia",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 0,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_skibiditoilet_multiskin",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 0,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_skibiditoilet_over",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 0,
+      "customHooks": 12
+    },
+    {
+      "class": "npc_drg_skibiditoilet_parasite",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 17
+    },
+    {
+      "class": "npc_drg_skibiditoilet_parasitev2",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 17
+    },
+    {
+      "class": "npc_drg_skibiditoilet_rocket",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 5,
+      "customHooks": 19
+    },
+    {
+      "class": "npc_drg_skibiditoilet_rocketsunglasses",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 5,
+      "customHooks": 12
+    },
+    {
+      "class": "npc_drg_skibiditoilet_saint",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_skibiditoilet_scientist",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 3,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_skibiditoilet_silent",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 0,
+      "customHooks": 11
+    },
+    {
+      "class": "npc_drg_skibiditoilet_speakerman",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_skibiditoilet_speakerman_ranged",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 5,
+      "customHooks": 18
+    },
+    {
+      "class": "npc_drg_skibiditoilet_staticface",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 0,
+      "customHooks": 12
+    },
+    {
+      "class": "npc_drg_skibiditoilet_sunglasses",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 0,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_skibiditoilet_swordsman",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 0,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_skibiditoilet_tactic",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 12
+    },
+    {
+      "class": "npc_drg_skibiditoilet_terrorist_bomber",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 1,
+      "customHooks": 16
+    },
+    {
+      "class": "npc_drg_skibiditoilet_terrorist_giant",
+      "models": 1,
+      "matchedModels": 0,
+      "effects": 0,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_skibiditoilet_terrorist_phoenix",
+      "models": 1,
+      "matchedModels": 0,
+      "effects": 0,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_skibiditoilet_timetravel",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 8,
+      "customHooks": 17
+    },
+    {
+      "class": "npc_drg_skibiditoilet_trappropeller",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 0,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_skibiditoilet_tripod",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 4,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_speaker_heli",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 3,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_speakerman",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_speakerman_mechaboss",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 3,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_speakermantitan_upgr",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 4,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_speakermantitan_upgr_corrupted",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 7,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_testhuman",
+      "models": 2,
+      "matchedModels": 0,
+      "effects": 0,
+      "customHooks": 1
+    },
+    {
+      "class": "npc_drg_testnextbot",
+      "models": 1,
+      "matchedModels": 0,
+      "effects": 0,
+      "customHooks": 9
+    },
+    {
+      "class": "npc_drg_testsprite",
+      "models": 0,
+      "matchedModels": 0,
+      "effects": 0,
+      "customHooks": 5
+    },
+    {
+      "class": "npc_drg_toiletcamera_spy",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 1,
+      "customHooks": 13
+    },
+    {
+      "class": "npc_drg_tvman_mechaboss",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 1,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_tvman_mechaboss_mk2",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 7,
+      "customHooks": 16
+    },
+    {
+      "class": "npc_drg_tvman_mechaboss_v2",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_tvman_mechaboss_v2_speaker",
+      "models": 1,
+      "matchedModels": 1,
+      "effects": 2,
+      "customHooks": 14
+    },
+    {
+      "class": "npc_drg_zombie",
+      "models": 1,
+      "matchedModels": 0,
+      "effects": 0,
+      "customHooks": 7
+    }
+  ]
+}

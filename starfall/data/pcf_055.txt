@@ -1,0 +1,1 @@
+return {["dfe8d2e3-3f1c-4a46-9f75-c85b88042ada"]={["material"]="particle/particle_flares/anam_white_add",["rate"]=100,["burst"]=0,["life"]=0.75,["size"]=749,["alpha"]=15,["children"]=true},["8b3e15c9-db61-4bae-aad7-48aa6d1105a3"]={["material"]="effects/particle_glow_05",["rate"]=40,["burst"]=0,["life"]=0.400000006,["size"]=382,["alpha"]=21,["children"]=false}}

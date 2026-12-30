@@ -1,0 +1,6376 @@
+{
+  "format": "shkibidi_model_motion",
+  "version": 1,
+  "notes": [
+    "Speeds are Source units per second at native animation rate.",
+    "Foot-excursion estimates assume a 60% stance phase and are approximate.",
+    "Only the first blend is sampled. Included models, layers, IK and procedural bones are not evaluated.",
+    "Bone names and locomotion labels are heuristics; missing evidence does not prove absence of legs."
+  ],
+  "models": [
+    {
+      "path": "models/attacksphere_skibidimage.mdl",
+      "version": 49,
+      "bones": 1,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/bendu/skbt_laser_09.mdl",
+      "version": 48,
+      "bones": 14,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/bendu/skbt_scimech_laser.mdl",
+      "version": 48,
+      "bones": 13,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/bendu/skibidi_astro_v1.mdl",
+      "version": 48,
+      "bones": 8,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_IDLE",
+          "type": "walk",
+          "duration": 1,
+          "fps": 30,
+          "frames": 31,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/bendu/skibidi_defensive.mdl",
+      "version": 48,
+      "bones": 15,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1.3333333333333333,
+          "fps": 30,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.8,
+          "fps": 50,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/bendu/skibidi_tri_acid_heli.mdl",
+      "version": 48,
+      "bones": 9,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1,
+          "fps": 30,
+          "frames": 31,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.6,
+          "fps": 50,
+          "frames": 31,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/blaze/new_gundam_breaker/fx/beam.mdl",
+      "version": 49,
+      "bones": 2,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/boombox_bike_skibiditoilet.mdl",
+      "version": 49,
+      "bones": 58,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_L_Toe0",
+        "wheel"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.9666666666666667,
+          "fps": 30,
+          "frames": 30,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 27.586437334578275,
+          "footTravel": 3.687444866873168,
+          "legMotion": true,
+          "speed": 6.3576635635744285,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.725,
+          "fps": 40,
+          "frames": 30,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 27.586437334578275,
+          "footTravel": 3.687444866873168,
+          "legMotion": true,
+          "speed": 8.47688475143257,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 6.3576635635744285,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 8.47688475143257,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/boomboxman_new.mdl",
+      "version": 48,
+      "bones": 55,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 43.48842481832101,
+          "footTravel": 21.67117949281639,
+          "legMotion": true,
+          "speed": 54.177948732040974,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.5,
+          "fps": 40,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 96.73501739941167,
+          "footTravel": 36.8093263057192,
+          "legMotion": true,
+          "speed": 122.69775435239735,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 54.177948732040974,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 122.69775435239735,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/camera_tripod.mdl",
+      "version": 49,
+      "bones": 18,
+      "legBones": [
+        "Combine_Strider.Leg_Right_Bone",
+        "Combine_Strider.Leg_Right_Bone1",
+        "Combine_Strider.Foot_Right",
+        "Combine_Strider.Leg_Hind_Bone",
+        "Combine_Strider.Leg_Hind_Bone1",
+        "Combine_Strider.Foot_Hind",
+        "Combine_Strider.Leg_Left_Bone",
+        "Combine_Strider.Leg_Left_Bone1",
+        "Combine_Strider.Foot_Left"
+      ],
+      "footBones": [
+        "Combine_Strider.Foot_Left",
+        "Combine_Strider.Foot_Right"
+      ],
+      "sequences": [
+        {
+          "name": "walk_all",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 3,
+          "fps": 30,
+          "frames": 91,
+          "blends": 9,
+          "rootSpeed": 94.81984456380214,
+          "legAngularDeg": 71.53203392196222,
+          "footTravel": 201.6594432822814,
+          "legMotion": true,
+          "speed": 94.81984456380214,
+          "method": "root_motion",
+          "confidence": "medium"
+        },
+        {
+          "name": "fastwalk_all",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 2,
+          "fps": 30,
+          "frames": 61,
+          "blends": 18,
+          "rootSpeed": 194.43807983398452,
+          "legAngularDeg": 75.33482624341629,
+          "footTravel": 272.8553091379579,
+          "legMotion": true,
+          "speed": 194.43807983398452,
+          "method": "root_motion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 94.81984456380214,
+        "name": "walk_all",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 194.43807983398452,
+        "name": "fastwalk_all",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/cameraman2_ranged_skibiditoilet.mdl",
+      "version": 49,
+      "bones": 57,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6,
+          "fps": 30,
+          "frames": 19,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 58.88588838692517,
+          "footTravel": 21.15643010373673,
+          "legMotion": true,
+          "speed": 58.7678613992687,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.45,
+          "fps": 40,
+          "frames": 19,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 109.28616699633555,
+          "footTravel": 42.334996062605256,
+          "legMotion": true,
+          "speed": 156.79628171335278,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run2",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.45,
+          "fps": 40,
+          "frames": 19,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 109.28616699633555,
+          "footTravel": 42.33498616466984,
+          "legMotion": true,
+          "speed": 156.79624505433273,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 58.7678613992687,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 156.79626338384276,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 2
+      }
+    },
+    {
+      "path": "models/cameraman2_skibiditoilet.mdl",
+      "version": 49,
+      "bones": 55,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 43.48835884685086,
+          "footTravel": 21.66747106884682,
+          "legMotion": true,
+          "speed": 54.16867767211705,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.5,
+          "fps": 40,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 96.73075328203215,
+          "footTravel": 36.81145016111262,
+          "legMotion": true,
+          "speed": 122.7048338703754,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 54.16867767211705,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 122.7048338703754,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/cameraman_apc_skibiditoilet.mdl",
+      "version": 49,
+      "bones": 73,
+      "legBones": [
+        "APC.Wheel_RL_Shock",
+        "APC.Wheel_RL_Rotate",
+        "APC.Wheel_FL_Shock",
+        "APC.Wheel_FL_Turn",
+        "APC.Wheel_FL_Rotate",
+        "APC.Wheel_FR_Shock",
+        "APC.Wheel_FR_Turn",
+        "APC.Wheel_FR_Rotate",
+        "APC.Wheel_RR_Shock",
+        "APC.Wheel_RR_Rotate",
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "move",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1.6,
+          "fps": 25,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 179.9999758293243,
+          "footTravel": 3.7058295104986163,
+          "legMotion": true,
+          "speed": 3.860239073436059,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "rmove",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.8,
+          "fps": 50,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 179.9999758293243,
+          "footTravel": 3.7058295104986163,
+          "legMotion": true,
+          "speed": 7.720478146872118,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 3.860239073436059,
+        "name": "move",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 7.720478146872118,
+        "name": "rmove",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/cameraman_apc_skibiditoilet_cannon.mdl",
+      "version": 49,
+      "bones": 2,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/cameraman_crookback_ranged_skibiditoilet.mdl",
+      "version": 49,
+      "bones": 59,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 49.631610855038794,
+          "footTravel": 105.81776119076065,
+          "legMotion": true,
+          "speed": 264.54440297690167,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.45,
+          "fps": 40,
+          "frames": 19,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 91.69812680644867,
+          "footTravel": 183.48872539329113,
+          "legMotion": true,
+          "speed": 679.5878718270042,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 264.54440297690167,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 679.5878718270042,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/cameraman_crookback_skibiditoilet.mdl",
+      "version": 49,
+      "bones": 55,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 59.06837833301217,
+          "footTravel": 105.8138071843441,
+          "legMotion": true,
+          "speed": 264.5345179608603,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.45,
+          "fps": 40,
+          "frames": 19,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 108.02564428272144,
+          "footTravel": 150.5224623282456,
+          "legMotion": true,
+          "speed": 557.4906012157245,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 264.5345179608603,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 557.4906012157245,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/cameraman_crookback_upgrade.mdl",
+      "version": 48,
+      "bones": 58,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1.1333333333333333,
+          "fps": 30,
+          "frames": 35,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 175.57729354972506,
+          "footTravel": 134.5562625608933,
+          "legMotion": true,
+          "speed": 197.87685670719603,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.55,
+          "fps": 40,
+          "frames": 23,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 179.3863603914286,
+          "footTravel": 175.4785983576341,
+          "legMotion": true,
+          "speed": 531.7533283564669,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 197.87685670719603,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 531.7533283564669,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/cameraman_headphones.mdl",
+      "version": 48,
+      "bones": 61,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 43.488390268792685,
+          "footTravel": 21.6696448855819,
+          "legMotion": true,
+          "speed": 54.17411221395475,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.5,
+          "fps": 40,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 96.73077243476726,
+          "footTravel": 36.80988128123566,
+          "legMotion": true,
+          "speed": 122.69960427078554,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 54.17411221395475,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 122.69960427078554,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/cameraman_mecha_giant.mdl",
+      "version": 49,
+      "bones": 93,
+      "legBones": [
+        "ValveBiped.Bip01_L_Thigh",
+        "lthightwist",
+        "lthightwist1",
+        "lthightwist2",
+        "ValveBiped.Bip01_L_Calf",
+        "xtra_mus_l_knee",
+        "ValveBiped.Bip01_L_Foot",
+        "xtra_mus_l_foot",
+        "ValveBiped.Bip01_L_Toe0",
+        "xtra_mus_l_toe",
+        "ValveBiped.Bip01_R_Thigh",
+        "rthightwist",
+        "rthightwist1",
+        "rthightwist2",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "xtra_mus_r_foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "xtra_mus_r_toe"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6333333333333333,
+          "fps": 30,
+          "frames": 20,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 29.621988219773026,
+          "footTravel": 220.7960827660674,
+          "legMotion": true,
+          "speed": 581.0423230685985,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.45,
+          "fps": 40,
+          "frames": 19,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 56.77621949120741,
+          "footTravel": 406.56094258637427,
+          "legMotion": true,
+          "speed": 1505.781268838423,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 581.0423230685985,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 1505.781268838423,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/cameraman_ranged_skibiditoilet.mdl",
+      "version": 49,
+      "bones": 57,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6,
+          "fps": 30,
+          "frames": 19,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 58.88588472973668,
+          "footTravel": 21.15642941915682,
+          "legMotion": true,
+          "speed": 58.76785949765783,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.45,
+          "fps": 40,
+          "frames": 19,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 109.2861671367443,
+          "footTravel": 42.33499532326474,
+          "legMotion": true,
+          "speed": 156.79627897505458,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run2",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.45,
+          "fps": 40,
+          "frames": 19,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 109.2861671367443,
+          "footTravel": 42.3349854236061,
+          "legMotion": true,
+          "speed": 156.7962423096522,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 58.76785949765783,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 156.7962606423534,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 2
+      }
+    },
+    {
+      "path": "models/cameraman_skibiditoilet.mdl",
+      "version": 49,
+      "bones": 55,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 43.48835884685086,
+          "footTravel": 21.66746987313198,
+          "legMotion": true,
+          "speed": 54.16867468282996,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.5,
+          "fps": 40,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 96.7307532851427,
+          "footTravel": 36.81144774894847,
+          "legMotion": true,
+          "speed": 122.70482582982822,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 54.16867468282996,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 122.70482582982822,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/cameraman_speakerspider.mdl",
+      "version": 49,
+      "bones": 10,
+      "legBones": [
+        "Combine_Strider.Leg_Right_Bone",
+        "Combine_Strider.Leg_Right_Bone1",
+        "Combine_Strider.Foot_Right",
+        "Combine_Strider.Leg_Hind_Bone",
+        "Combine_Strider.Leg_Hind_Bone1",
+        "Combine_Strider.Foot_Hind",
+        "Combine_Strider.Leg_Left_Bone",
+        "Combine_Strider.Leg_Left_Bone1",
+        "Combine_Strider.Foot_Left"
+      ],
+      "footBones": [
+        "Combine_Strider.Foot_Left",
+        "Combine_Strider.Foot_Right"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1.2,
+          "fps": 25,
+          "frames": 31,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 88.82198767767555,
+          "footTravel": 378.9744208666583,
+          "legMotion": true,
+          "speed": 526.3533623148032,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.375,
+          "fps": 80,
+          "frames": 31,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 91.54381271309525,
+          "footTravel": 394.6901560111539,
+          "legMotion": true,
+          "speed": 1754.178471160684,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 526.3533623148032,
+        "name": "Walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 1754.178471160684,
+        "name": "Run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/cameramanoriginal_skibiditoilet.mdl",
+      "version": 48,
+      "bones": 56,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 43.488390268792685,
+          "footTravel": 21.669647541779348,
+          "legMotion": true,
+          "speed": 54.17411885444837,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.5,
+          "fps": 40,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 96.73077243204551,
+          "footTravel": 36.80922489364268,
+          "legMotion": true,
+          "speed": 122.69741631214227,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 54.17411885444837,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 122.69741631214227,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/cameramanscientist.mdl",
+      "version": 48,
+      "bones": 67,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 43.488390268792685,
+          "footTravel": 21.669647541779348,
+          "legMotion": true,
+          "speed": 54.17411885444837,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.5,
+          "fps": 40,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 96.73077243204551,
+          "footTravel": 36.80922489364268,
+          "legMotion": true,
+          "speed": 122.69741631214227,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 54.17411885444837,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 122.69741631214227,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/cameramantitan_upgr.mdl",
+      "version": 49,
+      "bones": 152,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "RightKneeUp",
+        "RightUpLegRoll",
+        "RightKneeRoll",
+        "RightUpLeg_Phys_Base01",
+        "ValveBiped.Bip01_R_Calf",
+        "RightKneeLow",
+        "RightLeg_Phys_Base01",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Thigh",
+        "LeftKneeUp",
+        "LeftUpLegRoll",
+        "LeftKneeRoll",
+        "LeftUpLeg_Phys_Base01",
+        "ValveBiped.Bip01_L_Calf",
+        "LeftKneeLow",
+        "LeftLeg_Phys_Base01",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.9333333333333333,
+          "fps": 30,
+          "frames": 29,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 61.92035858834994,
+          "footTravel": 335.0972447246715,
+          "legMotion": true,
+          "speed": 598.3879370083421,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.675,
+          "fps": 40,
+          "frames": 28,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 94.46460617521451,
+          "footTravel": 521.7989604329841,
+          "legMotion": true,
+          "speed": 1288.392494896257,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 598.3879370083421,
+        "name": "Walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 1288.392494896257,
+        "name": "Run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/cameramantitan_upgr_v2.mdl",
+      "version": 49,
+      "bones": 152,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "RightKneeUp",
+        "RightUpLegRoll",
+        "RightKneeRoll",
+        "RightUpLeg_Phys_Base01",
+        "ValveBiped.Bip01_R_Calf",
+        "RightKneeLow",
+        "RightLeg_Phys_Base01",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Thigh",
+        "LeftKneeUp",
+        "LeftUpLegRoll",
+        "LeftKneeRoll",
+        "LeftUpLeg_Phys_Base01",
+        "ValveBiped.Bip01_L_Calf",
+        "LeftKneeLow",
+        "LeftLeg_Phys_Base01",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.9333333333333333,
+          "fps": 30,
+          "frames": 29,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 61.92002896336539,
+          "footTravel": 335.0937272313228,
+          "legMotion": true,
+          "speed": 598.3816557702194,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.675,
+          "fps": 40,
+          "frames": 28,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 94.46441489153577,
+          "footTravel": 521.7847715096805,
+          "legMotion": true,
+          "speed": 1288.3574605177296,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 598.3816557702194,
+        "name": "Walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 1288.3574605177296,
+        "name": "Run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/cameraplungersman.mdl",
+      "version": 48,
+      "bones": 59,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1.0666666666666667,
+          "fps": 30,
+          "frames": 33,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 173.852261676206,
+          "footTravel": 35.424681028180984,
+          "legMotion": true,
+          "speed": 55.35106410653279,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.575,
+          "fps": 40,
+          "frames": 24,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 109.11509462381999,
+          "footTravel": 34.08985746932227,
+          "legMotion": true,
+          "speed": 98.81118107049933,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 55.35106410653279,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 98.81118107049933,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/cameraplungersman_upgrade.mdl",
+      "version": 48,
+      "bones": 63,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 43.488390268792685,
+          "footTravel": 21.669647541779348,
+          "legMotion": true,
+          "speed": 54.17411885444837,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.5,
+          "fps": 40,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 96.73077243204551,
+          "footTravel": 36.80922489364268,
+          "legMotion": true,
+          "speed": 122.69741631214227,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 54.17411885444837,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 122.69741631214227,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/cameraupgrade.mdl",
+      "version": 48,
+      "bones": 149,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "RightKneeUp",
+        "RightUpLegRoll",
+        "RightKneeRoll",
+        "RightUpLeg_Phys_Base01",
+        "ValveBiped.Bip01_R_Calf",
+        "RightKneeLow",
+        "RightLeg_Phys_Base01",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Thigh",
+        "LeftKneeUp",
+        "LeftUpLegRoll",
+        "LeftKneeRoll",
+        "LeftUpLeg_Phys_Base01",
+        "ValveBiped.Bip01_L_Calf",
+        "LeftKneeLow",
+        "LeftLeg_Phys_Base01",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.9333333333333333,
+          "fps": 30,
+          "frames": 29,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 61.917765167876084,
+          "footTravel": 335.07907811354755,
+          "legMotion": true,
+          "speed": 598.355496631335,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.675,
+          "fps": 40,
+          "frames": 28,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 94.46701651547505,
+          "footTravel": 521.7953457134341,
+          "legMotion": true,
+          "speed": 1288.3835696628003,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 598.355496631335,
+        "name": "Walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 1288.3835696628003,
+        "name": "Run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/chicken_skibiditoilet_mage.mdl",
+      "version": 49,
+      "bones": 41,
+      "legBones": [
+        "lknee",
+        "lankle",
+        "lfoot",
+        "lbacktoe",
+        "ltoe",
+        "ltoe2",
+        "lbacktoe1",
+        "rknee",
+        "rankle",
+        "rfoot",
+        "rbacktoe",
+        "rtoe",
+        "rtoe2",
+        "rbacktoe1"
+      ],
+      "footBones": [
+        "lankle",
+        "lfoot",
+        "lbacktoe",
+        "ltoe"
+      ],
+      "sequences": [
+        {
+          "name": "walk01",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1,
+          "fps": 30,
+          "frames": 31,
+          "blends": 1,
+          "rootSpeed": 11.382723808288574,
+          "legAngularDeg": 82.9316047130705,
+          "footTravel": 9.847690865519743,
+          "legMotion": true,
+          "speed": 11.382723808288574,
+          "method": "root_motion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run01",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.3333333333333333,
+          "fps": 30,
+          "frames": 11,
+          "blends": 1,
+          "rootSpeed": 112.33589172363281,
+          "legAngularDeg": 112.25228642322621,
+          "footTravel": 15.347080952213462,
+          "legMotion": true,
+          "speed": 112.33589172363281,
+          "method": "root_motion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run01Flap",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.3333333333333333,
+          "fps": 30,
+          "frames": 11,
+          "blends": 1,
+          "rootSpeed": 112.33589172363281,
+          "legAngularDeg": 112.25228642322621,
+          "footTravel": 15.347080952213462,
+          "legMotion": true,
+          "speed": 112.33589172363281,
+          "method": "root_motion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 11.382723808288574,
+        "name": "walk01",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 112.33589172363281,
+        "name": "run01",
+        "confidence": "medium",
+        "sequences": 2
+      }
+    },
+    {
+      "path": "models/error.mdl",
+      "version": 48,
+      "bones": 1,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/gas_mask_astro_upgr_hell_version.mdl",
+      "version": 48,
+      "bones": 45,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1.2333333333333334,
+          "fps": 30,
+          "frames": 38,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 1,
+          "fps": 30,
+          "frames": 31,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/helirockettoilet.mdl",
+      "version": 48,
+      "bones": 11,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/hunter/blocks/cube025x025x025.mdl",
+      "version": 48,
+      "bones": 1,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/jetpack_laser_toilet.mdl",
+      "version": 48,
+      "bones": 12,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/mbb_armbrust_67mm_laser-guided_rocket.mdl",
+      "version": 49,
+      "bones": 2,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/models/plantsvszombiesnpcs/browcoatzombie_standart.mdl",
+      "version": 48,
+      "bones": 64,
+      "legBones": [
+        "LeftUpLeg",
+        "LeftLeg",
+        "LeftFoot",
+        "LeftToeBase",
+        "RightUpLeg",
+        "RightLeg",
+        "RightFoot",
+        "RightToeBase"
+      ],
+      "footBones": [
+        "LeftFoot",
+        "RightFoot"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1.1,
+          "fps": 30,
+          "frames": 34,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 52.21450107703806,
+          "footTravel": 16.712821176761913,
+          "legMotion": true,
+          "speed": 25.32245632842714,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.5,
+          "fps": 30,
+          "frames": 16,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 92.22494958628944,
+          "footTravel": 31.59902316623364,
+          "legMotion": true,
+          "speed": 105.3300772207788,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 25.32245632842714,
+        "name": "Walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 105.3300772207788,
+        "name": "Run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/over_skibiditoilet.mdl",
+      "version": 49,
+      "bones": 12,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.4,
+          "fps": 50,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/over_skibiditoilet_andrew.mdl",
+      "version": 49,
+      "bones": 12,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.4,
+          "fps": 50,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/over_skibiditoilet_over.mdl",
+      "version": 49,
+      "bones": 12,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.4,
+          "fps": 50,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/over_skibiditoilet_s.mdl",
+      "version": 49,
+      "bones": 9,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.4,
+          "fps": 50,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/particle/sphere.mdl",
+      "version": 49,
+      "bones": 1,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/props_structures/bad_ancient_sphere.mdl",
+      "version": 49,
+      "bones": 12,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/rocketprojectile2.mdl",
+      "version": 48,
+      "bones": 72,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skbm_undead_rocket_toilet.mdl",
+      "version": 49,
+      "bones": 1,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skbt_agentboombox.mdl",
+      "version": 49,
+      "bones": 66,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.9,
+          "fps": 40,
+          "frames": 37,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 61.32228452884575,
+          "footTravel": 43.5647110709088,
+          "legMotion": true,
+          "speed": 80.67539087205333,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.5,
+          "fps": 60,
+          "frames": 31,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 81.88270412424623,
+          "footTravel": 47.688375612618955,
+          "legMotion": true,
+          "speed": 158.9612520420632,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 80.67539087205333,
+        "name": "Walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 158.9612520420632,
+        "name": "Run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/skbt_agentboomboxknifeproj.mdl",
+      "version": 49,
+      "bones": 1,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skbt_agentboomboxknifeptc.mdl",
+      "version": 49,
+      "bones": 1,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skbt_agentboomboxspearproj.mdl",
+      "version": 49,
+      "bones": 1,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skbt_astrodetainer.mdl",
+      "version": 49,
+      "bones": 39,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 1.5666666666666667,
+          "fps": 30,
+          "frames": 48,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skbt_buzzsawgod.mdl",
+      "version": 49,
+      "bones": 16,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 2,
+          "fps": 30,
+          "frames": 61,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.5,
+          "fps": 40,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skbt_cameraman_toxic_charged.mdl",
+      "version": 49,
+      "bones": 125,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "RightKneeUp",
+        "RightUpLegRoll",
+        "RightKneeRoll",
+        "RightUpLeg_Phys_Base01",
+        "ValveBiped.Bip01_R_Calf",
+        "RightKneeLow",
+        "RightLeg_Phys_Base01",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Thigh",
+        "LeftKneeUp",
+        "LeftUpLegRoll",
+        "LeftKneeRoll",
+        "LeftUpLeg_Phys_Base01",
+        "ValveBiped.Bip01_L_Calf",
+        "LeftKneeLow",
+        "LeftLeg_Phys_Base01",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1,
+          "fps": 30,
+          "frames": 31,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 59.650538650996,
+          "footTravel": 408.9719816733909,
+          "legMotion": true,
+          "speed": 681.6199694556516,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.5,
+          "fps": 40,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 88.0104392037114,
+          "footTravel": 544.5514044243826,
+          "legMotion": true,
+          "speed": 1815.1713480812753,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 681.6199694556516,
+        "name": "Walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 1815.1713480812753,
+        "name": "Run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/skbt_cameramancrookback_rpg.mdl",
+      "version": 49,
+      "bones": 59,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 45.66176693277129,
+          "footTravel": 97.74910725690042,
+          "legMotion": true,
+          "speed": 244.37276814225106,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.5,
+          "fps": 40,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 107.7817307479225,
+          "footTravel": 178.44473047161665,
+          "legMotion": true,
+          "speed": 594.8157682387222,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 244.37276814225106,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 594.8157682387222,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/skbt_dj_discoball.mdl",
+      "version": 49,
+      "bones": 1,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skbt_dj_discogrid.mdl",
+      "version": 49,
+      "bones": 1,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skbt_dj_upgr.mdl",
+      "version": 49,
+      "bones": 32,
+      "legBones": [
+        "Combine_Strider.Leg_Right_Bone",
+        "Combine_Strider.Leg_Right_Bone1",
+        "Combine_Strider.Foot_Right",
+        "Combine_Strider.Leg_Hind_Bone",
+        "Combine_Strider.Leg_Hind_Bone1",
+        "Combine_Strider.Foot_Hind",
+        "Combine_Strider.Leg_Left_Bone",
+        "Combine_Strider.Leg_Left_Bone1",
+        "Combine_Strider.Foot_Left"
+      ],
+      "footBones": [
+        "Combine_Strider.Foot_Left",
+        "Combine_Strider.Foot_Right"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 87.50733708761621,
+          "footTravel": 322.00346765970545,
+          "legMotion": true,
+          "speed": 805.0086691492637,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.4,
+          "fps": 50,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 87.50733708761621,
+          "footTravel": 322.00346765970545,
+          "legMotion": true,
+          "speed": 1341.6811152487728,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 805.0086691492637,
+        "name": "Walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 1341.6811152487728,
+        "name": "Run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/skbt_dj_upgrs.mdl",
+      "version": 49,
+      "bones": 25,
+      "legBones": [
+        "Combine_Strider.Leg_Right_Bone",
+        "Combine_Strider.Leg_Right_Bone1",
+        "Combine_Strider.Foot_Right",
+        "Combine_Strider.Leg_Hind_Bone",
+        "Combine_Strider.Leg_Hind_Bone1",
+        "Combine_Strider.Foot_Hind",
+        "Combine_Strider.Leg_Left_Bone",
+        "Combine_Strider.Leg_Left_Bone1",
+        "Combine_Strider.Foot_Left"
+      ],
+      "footBones": [
+        "Combine_Strider.Foot_Left",
+        "Combine_Strider.Foot_Right"
+      ],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skbt_gman_resurected_shield.mdl",
+      "version": 49,
+      "bones": 43,
+      "legBones": [
+        "thigh.L",
+        "thigh.R",
+        "thigh.L.001",
+        "thigh.L.006",
+        "thigh.R.001",
+        "thigh.R.006",
+        "thigh.L.002",
+        "thigh.L.004",
+        "thigh.R.002",
+        "thigh.R.004",
+        "thigh.L.003",
+        "thigh.R.003"
+      ],
+      "footBones": [
+        "thigh.L",
+        "thigh.R"
+      ],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skbt_jacksontoilet.mdl",
+      "version": 49,
+      "bones": 37,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.675,
+          "fps": 40,
+          "frames": 28,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.675,
+          "fps": 40,
+          "frames": 28,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skbt_mafiaupgr.mdl",
+      "version": 49,
+      "bones": 18,
+      "legBones": [
+        "leg1.L",
+        "leg2.L",
+        "leg1.L.001",
+        "leg2.L.001",
+        "leg1.R",
+        "leg2.R",
+        "leg1.R.001",
+        "leg2.R.001"
+      ],
+      "footBones": [
+        "leg1.L",
+        "leg1.R"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1,
+          "fps": 30,
+          "frames": 31,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 113.22233614044413,
+          "footTravel": 28.867581256039376,
+          "legMotion": true,
+          "speed": 48.1126354267323,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.6,
+          "fps": 50,
+          "frames": 31,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 113.22233614044413,
+          "footTravel": 28.867581256039376,
+          "legMotion": true,
+          "speed": 80.1877257112205,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 48.1126354267323,
+        "name": "Walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 80.1877257112205,
+        "name": "Run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/skbt_scientistspider.mdl",
+      "version": 49,
+      "bones": 61,
+      "legBones": [
+        "Bip_Knee1_L",
+        "Bip_Foot1_L",
+        "Bip_Knee2_L",
+        "Bip_Foot2_L",
+        "Bip_Knee3_L",
+        "Bip_Foot3_L",
+        "Bip_Knee1_R",
+        "Bip_Foot1_R",
+        "Bip_Knee2_R",
+        "Bip_Foot2_R",
+        "Bip_Knee3_R",
+        "Bip_Foot3_R"
+      ],
+      "footBones": [
+        "Bip_Foot1_L",
+        "Bip_Foot1_R"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1.2666666666666666,
+          "fps": 30,
+          "frames": 39,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 89.20034646141782,
+          "footTravel": 364.3030313974287,
+          "legMotion": true,
+          "speed": 479.3460939439852,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.76,
+          "fps": 50,
+          "frames": 39,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 89.20034646141782,
+          "footTravel": 364.3030313974287,
+          "legMotion": true,
+          "speed": 798.9101565733087,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 479.3460939439852,
+        "name": "Walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 798.9101565733087,
+        "name": "Run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/skbt_scientistspider_add.mdl",
+      "version": 49,
+      "bones": 22,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skbt_scientistspider_add2.mdl",
+      "version": 49,
+      "bones": 22,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skbt_scientistspider_mech.mdl",
+      "version": 49,
+      "bones": 27,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skbt_scientistspider_small.mdl",
+      "version": 49,
+      "bones": 32,
+      "legBones": [
+        "Bip_Knee1_L",
+        "Bip_Foot1_L",
+        "Bip_Knee2_L",
+        "Bip_Foot2_L",
+        "Bip_Knee3_L",
+        "Bip_Foot3_L",
+        "Bip_Knee1_R",
+        "Bip_Foot1_R",
+        "Bip_Knee2_R",
+        "Bip_Foot2_R",
+        "Bip_Knee3_R",
+        "Bip_Foot3_R"
+      ],
+      "footBones": [
+        "Bip_Foot1_L",
+        "Bip_Foot1_R"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1,
+          "fps": 30,
+          "frames": 31,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 51.02314488478525,
+          "footTravel": 20.574894807678,
+          "legMotion": true,
+          "speed": 34.29149134613,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.6,
+          "fps": 50,
+          "frames": 31,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 51.02314488478525,
+          "footTravel": 20.574894807678,
+          "legMotion": true,
+          "speed": 57.152485576883336,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 34.29149134613,
+        "name": "Walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 57.152485576883336,
+        "name": "Run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/skbt_speaker_dj_ghost.mdl",
+      "version": 49,
+      "bones": 19,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skbt_tv_titan_upgr.mdl",
+      "version": 49,
+      "bones": 58,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_L_Toe0",
+        "kneepad.R",
+        "kneepad.L"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1.2,
+          "fps": 30,
+          "frames": 37,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 58.407548499279436,
+          "footTravel": 407.3190832907427,
+          "legMotion": true,
+          "speed": 565.7209490149204,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.9,
+          "fps": 40,
+          "frames": 37,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 58.407548499279436,
+          "footTravel": 407.3190832907427,
+          "legMotion": true,
+          "speed": 754.2945986865604,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 565.7209490149204,
+        "name": "Walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 754.2945986865604,
+        "name": "Run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/skib_glitchycameraman_plungerproj.mdl",
+      "version": 48,
+      "bones": 1,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skib_glitchycameramanplungersman.mdl",
+      "version": 48,
+      "bones": 24,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibidi_acidbarrel.mdl",
+      "version": 48,
+      "bones": 7,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.4,
+          "fps": 50,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibidi_hydra.mdl",
+      "version": 49,
+      "bones": 56,
+      "legBones": [
+        "Combine_Strider.Leg_Right_Bone",
+        "Combine_Strider.Leg_Right_Bone1",
+        "Combine_Strider.Foot_Right",
+        "Combine_Strider.Leg_Hind_Bone",
+        "Combine_Strider.Leg_Hind_Bone1",
+        "Combine_Strider.Foot_Hind",
+        "Combine_Strider.Leg_Left_Bone",
+        "Combine_Strider.Leg_Left_Bone1",
+        "Combine_Strider.Foot_Left"
+      ],
+      "footBones": [
+        "Combine_Strider.Foot_Left",
+        "Combine_Strider.Foot_Right"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1.2,
+          "fps": 25,
+          "frames": 31,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 88.82079794866924,
+          "footTravel": 378.9810815052605,
+          "legMotion": true,
+          "speed": 526.3626132017507,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.375,
+          "fps": 80,
+          "frames": 31,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 91.54188002908066,
+          "footTravel": 394.6914505020306,
+          "legMotion": true,
+          "speed": 1754.1842244534694,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 526.3626132017507,
+        "name": "Walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 1754.1842244534694,
+        "name": "Run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/skibidi_tripod.mdl",
+      "version": 49,
+      "bones": 23,
+      "legBones": [
+        "Combine_Strider.Leg_Right_Bone",
+        "Combine_Strider.Leg_Right_Bone1",
+        "Combine_Strider.Foot_Right",
+        "Combine_Strider.Leg_Hind_Bone",
+        "Combine_Strider.Leg_Hind_Bone1",
+        "Combine_Strider.Foot_Hind",
+        "Combine_Strider.Leg_Left_Bone",
+        "Combine_Strider.Leg_Left_Bone1",
+        "Combine_Strider.Foot_Left"
+      ],
+      "footBones": [
+        "Combine_Strider.Foot_Left",
+        "Combine_Strider.Foot_Right"
+      ],
+      "sequences": [
+        {
+          "name": "walk_all",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 3,
+          "fps": 30,
+          "frames": 91,
+          "blends": 9,
+          "rootSpeed": 94.81984456380214,
+          "legAngularDeg": 71.53311162142654,
+          "footTravel": 201.61304210189212,
+          "legMotion": true,
+          "speed": 94.81984456380214,
+          "method": "root_motion",
+          "confidence": "medium"
+        },
+        {
+          "name": "fastwalk_all",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 2,
+          "fps": 30,
+          "frames": 61,
+          "blends": 18,
+          "rootSpeed": 194.43807983398452,
+          "legAngularDeg": 75.33174520216824,
+          "footTravel": 272.85219426948703,
+          "legMotion": true,
+          "speed": 194.43807983398452,
+          "method": "root_motion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 94.81984456380214,
+        "name": "walk_all",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 194.43807983398452,
+        "name": "fastwalk_all",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/skibidi_tripod_shooter.mdl",
+      "version": 49,
+      "bones": 21,
+      "legBones": [
+        "Combine_Strider.Leg_Right_Bone",
+        "Combine_Strider.Leg_Right_Bone1",
+        "Combine_Strider.Foot_Right",
+        "Combine_Strider.Leg_Hind_Bone",
+        "Combine_Strider.Leg_Hind_Bone1",
+        "Combine_Strider.Foot_Hind",
+        "Combine_Strider.Leg_Left_Bone",
+        "Combine_Strider.Leg_Left_Bone1",
+        "Combine_Strider.Foot_Left"
+      ],
+      "footBones": [
+        "Combine_Strider.Foot_Left",
+        "Combine_Strider.Foot_Right"
+      ],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibidibathtub_upgade.mdl",
+      "version": 48,
+      "bones": 18,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1,
+          "fps": 40,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 1,
+          "fps": 40,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibidireactive_butcher.mdl",
+      "version": 49,
+      "bones": 17,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1.3333333333333333,
+          "fps": 30,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.5,
+          "fps": 40,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_3head.mdl",
+      "version": 49,
+      "bones": 24,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.5,
+          "fps": 40,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_astrofigher.mdl",
+      "version": 49,
+      "bones": 9,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run 1",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 1.3333333333333333,
+          "fps": 30,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run 2",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.4,
+          "fps": 50,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_astrofigher_big.mdl",
+      "version": 49,
+      "bones": 9,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run 1",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 1.3333333333333333,
+          "fps": 30,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run 2",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.4,
+          "fps": 50,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_bomberterrorist.mdl",
+      "version": 48,
+      "bones": 12,
+      "legBones": [
+        "BBip_Knee1_L",
+        "BBip_Knee1_R",
+        "Bip_Knee1_L",
+        "Bip_Knee1_R"
+      ],
+      "footBones": [
+        "BBip_Knee1_L",
+        "BBip_Knee1_R"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 80.33001409366304,
+          "footTravel": 31.79315571564153,
+          "legMotion": true,
+          "speed": 79.48288928910382,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 80.33001409366304,
+          "footTravel": 31.79315571564153,
+          "legMotion": true,
+          "speed": 79.48288928910382,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 79.48288928910382,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 79.48288928910382,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/skibiditoilet_bonesaw.mdl",
+      "version": 48,
+      "bones": 20,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.4,
+          "fps": 50,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_boney.mdl",
+      "version": 49,
+      "bones": 5,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_bulldozer.mdl",
+      "version": 49,
+      "bones": 18,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1,
+          "fps": 20,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.5,
+          "fps": 40,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_bulldozer_modifed.mdl",
+      "version": 48,
+      "bones": 29,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 4.366666666666666,
+          "fps": 30,
+          "frames": 132,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.9333333333333333,
+          "fps": 30,
+          "frames": 29,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_camera_raketen_spy.mdl",
+      "version": 49,
+      "bones": 1,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_camera_spy.mdl",
+      "version": 49,
+      "bones": 12,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.4,
+          "fps": 50,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_camerawoman.mdl",
+      "version": 49,
+      "bones": 67,
+      "legBones": [
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_L_Toe0",
+        "ValveBiped.Bip01_R_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.8666666666666667,
+          "fps": 30,
+          "frames": 27,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 42.877412300834635,
+          "footTravel": 20.116998872594152,
+          "legMotion": true,
+          "speed": 38.68653629345029,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.5,
+          "fps": 40,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 59.665250116925236,
+          "footTravel": 36.11648593489548,
+          "legMotion": true,
+          "speed": 120.3882864496516,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 38.68653629345029,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 120.3882864496516,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/skibiditoilet_clawboss.mdl",
+      "version": 49,
+      "bones": 91,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.96,
+          "fps": 25,
+          "frames": 25,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.6857142857142857,
+          "fps": 35,
+          "frames": 25,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_cop.mdl",
+      "version": 49,
+      "bones": 10,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.4,
+          "fps": 50,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_crazybald.mdl",
+      "version": 49,
+      "bones": 10,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.4,
+          "fps": 50,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_dj.mdl",
+      "version": 49,
+      "bones": 4,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.4,
+          "fps": 50,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_erectus.mdl",
+      "version": 49,
+      "bones": 62,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6333333333333333,
+          "fps": 30,
+          "frames": 20,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 49.79592184588406,
+          "footTravel": 29.35708377712797,
+          "legMotion": true,
+          "speed": 77.25548362402098,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.475,
+          "fps": 40,
+          "frames": 20,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 84.82673263179804,
+          "footTravel": 48.30999723130809,
+          "legMotion": true,
+          "speed": 169.50876221511612,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 77.25548362402098,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 169.50876221511612,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/skibiditoilet_female1.mdl",
+      "version": 49,
+      "bones": 10,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.8,
+          "fps": 25,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.475,
+          "fps": 40,
+          "frames": 20,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_firebreather.mdl",
+      "version": 49,
+      "bones": 5,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6333333333333333,
+          "fps": 30,
+          "frames": 20,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.475,
+          "fps": 40,
+          "frames": 20,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_flashlightcritical.mdl",
+      "version": 48,
+      "bones": 9,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_flyingparasite.mdl",
+      "version": 49,
+      "bones": 42,
+      "legBones": [
+        "HCfast.leg_bone1_L",
+        "HCfast.leg_bone2_L",
+        "HCfast.leg_bone3_L",
+        "HCfast.leg_bone1_R",
+        "HCfast.leg_bone2_R",
+        "HCfast.leg_bone3_R"
+      ],
+      "footBones": [
+        "HCfast.leg_bone1_L",
+        "HCfast.leg_bone1_R"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1.3333333333333333,
+          "fps": 30,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 51.43844941678674,
+          "footTravel": 0.07599562270992144,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 1,
+          "fps": 40,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 51.43844941678674,
+          "footTravel": 0.07599562270992144,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_flyingsaw.mdl",
+      "version": 49,
+      "bones": 8,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 2,
+          "fps": 30,
+          "frames": 61,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 1.5,
+          "fps": 40,
+          "frames": 61,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_g-toilet_mk4.mdl",
+      "version": 48,
+      "bones": 24,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_giantgman.mdl",
+      "version": 49,
+      "bones": 17,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1.6,
+          "fps": 25,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 1,
+          "fps": 40,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Skill",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1.6,
+          "fps": 25,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_glitch.mdl",
+      "version": 49,
+      "bones": 8,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1.6,
+          "fps": 25,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 1,
+          "fps": 40,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_gman-toilet_mk4.mdl",
+      "version": 48,
+      "bones": 21,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_gman.mdl",
+      "version": 49,
+      "bones": 18,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1.6,
+          "fps": 25,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 1,
+          "fps": 40,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Skill",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.28,
+          "fps": 25,
+          "frames": 8,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_gman_mk2.mdl",
+      "version": 49,
+      "bones": 17,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_gman_mk3.mdl",
+      "version": 48,
+      "bones": 17,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_gman_upgr.mdl",
+      "version": 49,
+      "bones": 22,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_gman_upgr_broken.mdl",
+      "version": 48,
+      "bones": 22,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_grabber.mdl",
+      "version": 49,
+      "bones": 40,
+      "legBones": [
+        "wheelsfwd",
+        "wheelsback"
+      ],
+      "footBones": [
+        "wheelsfwd",
+        "wheelsback"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6,
+          "fps": 30,
+          "frames": 19,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 176.7576665696313,
+          "footTravel": 14.440855690764515,
+          "legMotion": true,
+          "speed": 40.11348802990143,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.6,
+          "fps": 30,
+          "frames": 19,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 0,
+          "footTravel": 10.029642429745056,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": {
+        "speed": 40.11348802990143,
+        "name": "Walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_heli.mdl",
+      "version": 49,
+      "bones": 10,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_heli_balaclava.mdl",
+      "version": 49,
+      "bones": 8,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1.3333333333333333,
+          "fps": 30,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 1.3333333333333333,
+          "fps": 30,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_mafia.mdl",
+      "version": 48,
+      "bones": 14,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.4,
+          "fps": 50,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_parasite.mdl",
+      "version": 49,
+      "bones": 39,
+      "legBones": [
+        "HCfast.leg_bone1_L",
+        "HCfast.leg_bone2_L",
+        "HCfast.leg_bone3_L",
+        "HCfast.leg_bone1_R",
+        "HCfast.leg_bone2_R",
+        "HCfast.leg_bone3_R"
+      ],
+      "footBones": [
+        "HCfast.leg_bone1_L",
+        "HCfast.leg_bone1_R"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6,
+          "fps": 15,
+          "frames": 10,
+          "blends": 1,
+          "rootSpeed": 128.0065155029301,
+          "legAngularDeg": 96.74062538904006,
+          "footTravel": 2.4431575675396537,
+          "legMotion": true,
+          "speed": 128.0065155029301,
+          "method": "root_motion",
+          "confidence": "high"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.3,
+          "fps": 30,
+          "frames": 10,
+          "blends": 1,
+          "rootSpeed": 256.0130310058602,
+          "legAngularDeg": 96.74062538904006,
+          "footTravel": 2.4431575675396537,
+          "legMotion": true,
+          "speed": 256.0130310058602,
+          "method": "root_motion",
+          "confidence": "high"
+        }
+      ],
+      "walk": {
+        "speed": 128.0065155029301,
+        "name": "Walk",
+        "confidence": "high",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 256.0130310058602,
+        "name": "Run",
+        "confidence": "high",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/skibiditoilet_parasitev2.mdl",
+      "version": 48,
+      "bones": 40,
+      "legBones": [
+        "HCfast.leg_bone1_L",
+        "HCfast.leg_bone2_L",
+        "HCfast.leg_bone3_L",
+        "HCfast.leg_bone1_R",
+        "HCfast.leg_bone2_R",
+        "HCfast.leg_bone3_R"
+      ],
+      "footBones": [
+        "HCfast.leg_bone1_L",
+        "HCfast.leg_bone1_R"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6,
+          "fps": 15,
+          "frames": 10,
+          "blends": 1,
+          "rootSpeed": 128.00651550293065,
+          "legAngularDeg": 96.73744020217761,
+          "footTravel": 2.4431652680684017,
+          "legMotion": true,
+          "speed": 128.00651550293065,
+          "method": "root_motion",
+          "confidence": "high"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.3,
+          "fps": 30,
+          "frames": 10,
+          "blends": 1,
+          "rootSpeed": 256.0130310058613,
+          "legAngularDeg": 96.73744020217761,
+          "footTravel": 2.4431652680684017,
+          "legMotion": true,
+          "speed": 256.0130310058613,
+          "method": "root_motion",
+          "confidence": "high"
+        }
+      ],
+      "walk": {
+        "speed": 128.00651550293065,
+        "name": "Walk",
+        "confidence": "high",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 256.0130310058613,
+        "name": "Run",
+        "confidence": "high",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/skibiditoilet_randommale.mdl",
+      "version": 49,
+      "bones": 10,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.4,
+          "fps": 50,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_rocket.mdl",
+      "version": 49,
+      "bones": 10,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.8,
+          "fps": 25,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.45,
+          "fps": 40,
+          "frames": 19,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_rocketsunglasses.mdl",
+      "version": 49,
+      "bones": 10,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.8,
+          "fps": 25,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.5714285714285714,
+          "fps": 35,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_rocketsunglassesrocket.mdl",
+      "version": 49,
+      "bones": 1,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_saint.mdl",
+      "version": 49,
+      "bones": 10,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_saintspirit.mdl",
+      "version": 49,
+      "bones": 2,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_scientist.mdl",
+      "version": 49,
+      "bones": 11,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.8,
+          "fps": 25,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.5,
+          "fps": 40,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_scientistupgr.mdl",
+      "version": 49,
+      "bones": 17,
+      "legBones": [
+        "Bip_Knee1_L",
+        "Bip_Foot1_L",
+        "Bip_Knee1_R",
+        "1Bip_Knee1_L",
+        "1Bip_Knee1_R"
+      ],
+      "footBones": [
+        "Bip_Foot1_L",
+        "Bip_Knee1_R"
+      ],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_scientistupgr_speaker.mdl",
+      "version": 49,
+      "bones": 4,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_silent.mdl",
+      "version": 49,
+      "bones": 175,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_speakerman_v2_of.mdl",
+      "version": 49,
+      "bones": 115,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "RightKneeUp",
+        "RightUpLegRoll",
+        "RightKneeRoll",
+        "RightUpLeg_Phys_Base01",
+        "ValveBiped.Bip01_R_Calf",
+        "RightKneeLow",
+        "RightLeg_Phys_Base01",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Thigh",
+        "LeftKneeUp",
+        "LeftUpLegRoll",
+        "LeftKneeRoll",
+        "LeftUpLeg_Phys_Base01",
+        "ValveBiped.Bip01_L_Calf",
+        "LeftKneeLow",
+        "LeftLeg_Phys_Base01",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.8,
+          "fps": 30,
+          "frames": 25,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 59.962050023541835,
+          "footTravel": 380.12902553834033,
+          "legMotion": true,
+          "speed": 791.9354698715424,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.4166666666666667,
+          "fps": 60,
+          "frames": 26,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 88.77591044323849,
+          "footTravel": 535.6564300643174,
+          "legMotion": true,
+          "speed": 2142.6257202572697,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 791.9354698715424,
+        "name": "Walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 2142.6257202572697,
+        "name": "Run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/skibiditoilet_sunglasses.mdl",
+      "version": 49,
+      "bones": 5,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.4,
+          "fps": 50,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_swordsmaster.mdl",
+      "version": 49,
+      "bones": 27,
+      "legBones": [
+        "Combine_Strider.Leg_Right_Bone",
+        "Combine_Strider.Leg_Right_Bone1",
+        "Combine_Strider.Foot_Right",
+        "Combine_Strider.Leg_Hind_Bone",
+        "Combine_Strider.Leg_Hind_Bone1",
+        "Combine_Strider.Foot_Hind",
+        "Combine_Strider.Leg_Left_Bone",
+        "Combine_Strider.Leg_Left_Bone1",
+        "Combine_Strider.Foot_Left"
+      ],
+      "footBones": [
+        "Combine_Strider.Foot_Left",
+        "Combine_Strider.Foot_Right"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1.6,
+          "fps": 30,
+          "frames": 49,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 54.199535508952636,
+          "footTravel": 262.61128007372554,
+          "legMotion": true,
+          "speed": 273.55341674346414,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.75,
+          "fps": 40,
+          "frames": 31,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 90.44076899987382,
+          "footTravel": 505.51365933938644,
+          "legMotion": true,
+          "speed": 1123.363687420859,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 273.55341674346414,
+        "name": "Walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 1123.363687420859,
+        "name": "Run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/skibiditoilet_tactical.mdl",
+      "version": 49,
+      "bones": 11,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.8,
+          "fps": 25,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.5,
+          "fps": 40,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Skill",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1.44,
+          "fps": 25,
+          "frames": 37,
+          "blends": 1,
+          "rootSpeed": 1100.3728230794281,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": 1100.3728230794281,
+          "method": "root_motion",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_terrorist2_ahmad.mdl",
+      "version": 49,
+      "bones": 5,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.4,
+          "fps": 50,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_terrorist2_giant_ahmad.mdl",
+      "version": 49,
+      "bones": 5,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.4,
+          "fps": 50,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_timetravel.mdl",
+      "version": 48,
+      "bones": 6,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_toxicskeleton.mdl",
+      "version": 48,
+      "bones": 6,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1,
+          "fps": 40,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 1,
+          "fps": 40,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_trappropeller.mdl",
+      "version": 48,
+      "bones": 16,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1.6,
+          "fps": 25,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 1.2857142857142858,
+          "fps": 35,
+          "frames": 46,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_tv_titan_mk2.mdl",
+      "version": 49,
+      "bones": 85,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1.3333333333333333,
+          "fps": 30,
+          "frames": 41,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.95,
+          "fps": 40,
+          "frames": 39,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibiditoilet_tv_woman.mdl",
+      "version": 49,
+      "bones": 75,
+      "legBones": [
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_L_Toe0",
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_R_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.8,
+          "fps": 30,
+          "frames": 25,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 54.09585023879982,
+          "footTravel": 18.750708409082655,
+          "legMotion": true,
+          "speed": 39.06397585225553,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.5,
+          "fps": 40,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 92.86116720357944,
+          "footTravel": 42.61097459368936,
+          "legMotion": true,
+          "speed": 142.03658197896456,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 39.06397585225553,
+        "name": "Walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 142.03658197896456,
+        "name": "Run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/skibiditoilet_tvman.mdl",
+      "version": 49,
+      "bones": 65,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "thightwistR",
+        "ValveBiped.Bip01_L_Thigh",
+        "thightwistL",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "rHeel",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_L_Toe0",
+        "lHeel"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6,
+          "fps": 30,
+          "frames": 19,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 51.11330520293252,
+          "footTravel": 21.75731156764047,
+          "legMotion": true,
+          "speed": 60.43697657677909,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.6,
+          "fps": 30,
+          "frames": 19,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 102.29150718935078,
+          "footTravel": 37.13527413822561,
+          "legMotion": true,
+          "speed": 103.15353927284892,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 60.43697657677909,
+        "name": "Walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 103.15353927284892,
+        "name": "Run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/skibiditoilet_tvman_large.mdl",
+      "version": 49,
+      "bones": 88,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "rHeel",
+        "thightwistR",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_L_Toe0",
+        "lHeel",
+        "thightwistL"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1.2666666666666666,
+          "fps": 30,
+          "frames": 39,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 40.13316646682777,
+          "footTravel": 43.53241281913151,
+          "legMotion": true,
+          "speed": 57.279490551488834,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 1.2666666666666666,
+          "fps": 30,
+          "frames": 39,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 88.90154554948836,
+          "footTravel": 101.21778436695666,
+          "legMotion": true,
+          "speed": 133.18129521967984,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 57.279490551488834,
+        "name": "Walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 133.18129521967984,
+        "name": "Run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/skibiditoiletterrorist_grenade.mdl",
+      "version": 49,
+      "bones": 2,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibtoilet_bombrocket.mdl",
+      "version": 49,
+      "bones": 8,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibtoilet_bombrocket_p.mdl",
+      "version": 49,
+      "bones": 1,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/skibtoilet_ovenbig.mdl",
+      "version": 49,
+      "bones": 27,
+      "legBones": [
+        "wheel1.L",
+        "wheel1.L.001",
+        "wheel1.L.002",
+        "wheel1.L.003"
+      ],
+      "footBones": [
+        "wheel1.L"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1,
+          "fps": 30,
+          "frames": 31,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 179.99996216936287,
+          "footTravel": 7.916059780563842,
+          "legMotion": true,
+          "speed": 13.193432967606403,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 1,
+          "fps": 30,
+          "frames": 31,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 167.99707088729008,
+          "footTravel": 18.514065325260162,
+          "legMotion": true,
+          "speed": 30.856775542100273,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 13.193432967606403,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 30.856775542100273,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/speakerman_skibiditoilet.mdl",
+      "version": 49,
+      "bones": 59,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.64,
+          "fps": 25,
+          "frames": 17,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 52.172011144049094,
+          "footTravel": 96.49165622381477,
+          "legMotion": true,
+          "speed": 251.28035474951764,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.4,
+          "fps": 40,
+          "frames": 17,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 110.31021696528151,
+          "footTravel": 138.31503457617754,
+          "legMotion": true,
+          "speed": 576.3126440674064,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 251.28035474951764,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 576.3126440674064,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/speakermanheli_skibiditoilet.mdl",
+      "version": 49,
+      "bones": 2,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.525,
+          "fps": 40,
+          "frames": 22,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/speakermanmecha_skibiditoilet.mdl",
+      "version": 49,
+      "bones": 64,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.72,
+          "fps": 25,
+          "frames": 19,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 78.5619893519746,
+          "footTravel": 438.161865907594,
+          "legMotion": true,
+          "speed": 1014.2635784898009,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.475,
+          "fps": 40,
+          "frames": 20,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 97.91297230282107,
+          "footTravel": 495.6137157743081,
+          "legMotion": true,
+          "speed": 1738.9954939449408,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 1014.2635784898009,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 1738.9954939449408,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/speakermansmall2_skibiditoilet.mdl",
+      "version": 49,
+      "bones": 55,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 43.48835884685086,
+          "footTravel": 21.667471839934752,
+          "legMotion": true,
+          "speed": 54.168679599836885,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.5,
+          "fps": 40,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 96.73075328203215,
+          "footTravel": 36.81145001033071,
+          "legMotion": true,
+          "speed": 122.70483336776904,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 54.168679599836885,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 122.70483336776904,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/speakermansmall_ranged_skibiditoilet.mdl",
+      "version": 49,
+      "bones": 60,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6,
+          "fps": 30,
+          "frames": 19,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 58.88588838692517,
+          "footTravel": 21.156430206750613,
+          "legMotion": true,
+          "speed": 58.767861685418374,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.45,
+          "fps": 40,
+          "frames": 19,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 109.28616699633555,
+          "footTravel": 42.33499587306419,
+          "legMotion": true,
+          "speed": 156.79628101134884,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run2",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.45,
+          "fps": 40,
+          "frames": 19,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 109.28616699633555,
+          "footTravel": 42.33498597336178,
+          "legMotion": true,
+          "speed": 156.79624434578437,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 58.767861685418374,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 156.79626267856662,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 2
+      }
+    },
+    {
+      "path": "models/speakermansmall_skibiditoilet.mdl",
+      "version": 49,
+      "bones": 58,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Toe0"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 43.48835884685086,
+          "footTravel": 21.667471839934752,
+          "legMotion": true,
+          "speed": 54.168679599836885,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.5,
+          "fps": 40,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 96.73075328203215,
+          "footTravel": 36.81145001033071,
+          "legMotion": true,
+          "speed": 122.70483336776904,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 54.168679599836885,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 122.70483336776904,
+        "name": "run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/speakerwoman.mdl",
+      "version": 49,
+      "bones": 70,
+      "legBones": [
+        "CC_Base_L_Thigh",
+        "CC_Base_L_Calf",
+        "CC_Base_L_Foot",
+        "CC_Base_L_ToeBase",
+        "CC_Base_L_CalfTwist01",
+        "CC_Base_L_CalfTwist02",
+        "CC_Base_L_ThighTwist01",
+        "CC_Base_L_ThighTwist02",
+        "CC_Base_R_Thigh",
+        "CC_Base_R_ThighTwist01",
+        "CC_Base_R_ThighTwist02",
+        "CC_Base_R_Calf",
+        "CC_Base_R_Foot",
+        "CC_Base_R_ToeBase",
+        "CC_Base_R_CalfTwist01",
+        "CC_Base_R_CalfTwist02"
+      ],
+      "footBones": [
+        "CC_Base_L_Foot",
+        "CC_Base_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.6666666666666666,
+          "fps": 30,
+          "frames": 21,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 101.64002117683386,
+          "footTravel": 40.33473494556013,
+          "legMotion": true,
+          "speed": 100.83683736390033,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 1.0666666666666667,
+          "fps": 30,
+          "frames": 33,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 53.020709021119316,
+          "footTravel": 33.45539212287508,
+          "legMotion": true,
+          "speed": 52.274050191992316,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 52.274050191992316,
+        "name": "walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 100.83683736390033,
+        "name": "Run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/tvman_mecha_giant.mdl",
+      "version": 49,
+      "bones": 66,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_L_Toe0",
+        "thightwistR",
+        "thightwistL",
+        "rHeel",
+        "lHeel"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6333333333333333,
+          "fps": 30,
+          "frames": 20,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 36.297953976817766,
+          "footTravel": 228.8103775703268,
+          "legMotion": true,
+          "speed": 602.1325725534916,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.6,
+          "fps": 30,
+          "frames": 19,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 99.67973265458826,
+          "footTravel": 460.55210544615215,
+          "legMotion": true,
+          "speed": 1279.3114040170894,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 602.1325725534916,
+        "name": "Walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 1279.3114040170894,
+        "name": "Run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/tvman_mecha_giant_v2.mdl",
+      "version": 49,
+      "bones": 66,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "ValveBiped.Bip01_L_Thigh",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_L_Toe0",
+        "rHeel",
+        "thightwistR",
+        "lHeel",
+        "thightwistL"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6333333333333333,
+          "fps": 30,
+          "frames": 20,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 59.570911506903656,
+          "footTravel": 378.81542385013245,
+          "legMotion": true,
+          "speed": 996.882694342454,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.6,
+          "fps": 30,
+          "frames": 19,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 105.20449749725559,
+          "footTravel": 465.48750258570664,
+          "legMotion": true,
+          "speed": 1293.020840515852,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 996.882694342454,
+        "name": "Walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 1293.020840515852,
+        "name": "Run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/tvman_mecha_giant_v2_speaker.mdl",
+      "version": 49,
+      "bones": 8,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6333333333333333,
+          "fps": 30,
+          "frames": 20,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.6,
+          "fps": 30,
+          "frames": 19,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": null,
+          "footTravel": null,
+          "legMotion": false,
+          "speed": null,
+          "method": "unavailable",
+          "confidence": "low"
+        }
+      ],
+      "walk": null,
+      "run": null
+    },
+    {
+      "path": "models/tvmanknife.mdl",
+      "version": 48,
+      "bones": 65,
+      "legBones": [
+        "ValveBiped.Bip01_R_Thigh",
+        "thightwistR",
+        "ValveBiped.Bip01_L_Thigh",
+        "thightwistL",
+        "ValveBiped.Bip01_R_Calf",
+        "ValveBiped.Bip01_R_Foot",
+        "ValveBiped.Bip01_R_Toe0",
+        "rHeel",
+        "ValveBiped.Bip01_L_Calf",
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_L_Toe0",
+        "lHeel"
+      ],
+      "footBones": [
+        "ValveBiped.Bip01_L_Foot",
+        "ValveBiped.Bip01_R_Foot"
+      ],
+      "sequences": [
+        {
+          "name": "Walk",
+          "activity": "ACT_WALK",
+          "type": "walk",
+          "duration": 0.6,
+          "fps": 30,
+          "frames": 19,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 51.11696322323241,
+          "footTravel": 21.757252410068148,
+          "legMotion": true,
+          "speed": 60.4368122501893,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        },
+        {
+          "name": "Run",
+          "activity": "ACT_RUN",
+          "type": "run",
+          "duration": 0.6,
+          "fps": 30,
+          "frames": 19,
+          "blends": 1,
+          "rootSpeed": 0,
+          "legAngularDeg": 102.29154267254347,
+          "footTravel": 37.13615162085304,
+          "legMotion": true,
+          "speed": 103.15597672459178,
+          "method": "foot_excursion",
+          "confidence": "medium"
+        }
+      ],
+      "walk": {
+        "speed": 60.4368122501893,
+        "name": "Walk",
+        "confidence": "medium",
+        "sequences": 1
+      },
+      "run": {
+        "speed": 103.15597672459178,
+        "name": "Run",
+        "confidence": "medium",
+        "sequences": 1
+      }
+    },
+    {
+      "path": "models/upggman2.0.mdl",
+      "version": 48,
+      "bones": 20,
+      "legBones": [],
+      "footBones": [],
+      "sequences": [],
+      "walk": null,
+      "run": null
+    }
+  ]
+}

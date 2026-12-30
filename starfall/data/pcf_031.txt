@@ -1,0 +1,1 @@
+return {["e4c9cb50-c625-4817-9008-5e948e0ce0ef"]={["material"]="effects/softglow",["rate"]=256,["burst"]=0,["life"]=0.0500000007,["size"]=3.1999988556,["alpha"]=255,["children"]=true},["67cf427b-1632-44ed-bbc8-01c1e0b1d008"]={["material"]="particle/flamethrowerfire/flamethrowerfire102",["rate"]=100,["burst"]=0,["life"]=1.2000000477,["size"]=5,["alpha"]=40,["children"]=false}}

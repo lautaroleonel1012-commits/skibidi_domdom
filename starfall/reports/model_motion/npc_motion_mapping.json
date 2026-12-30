@@ -1,0 +1,1167 @@
+[
+  {
+    "class": "npc_drg_ pochitay",
+    "model": null,
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_antlion",
+    "model": null,
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_camera_woman_skibidi",
+    "model": "models/skibiditoilet_camerawoman.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 38.7,
+    "walkConfidence": "medium",
+    "walkName": "walk",
+    "run": 120.4,
+    "runConfidence": "medium",
+    "runName": "run"
+  },
+  {
+    "class": "npc_drg_cameraman_apc",
+    "model": "models/cameraman_apc_skibiditoilet.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 3.9,
+    "walkConfidence": "medium",
+    "walkName": "move",
+    "run": 7.7,
+    "runConfidence": "medium",
+    "runName": "rmove"
+  },
+  {
+    "class": "npc_drg_cameraman_cameraman",
+    "model": "models/cameraman_skibiditoilet.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 54.2,
+    "walkConfidence": "medium",
+    "walkName": "walk",
+    "run": 122.7,
+    "runConfidence": "medium",
+    "runName": "run"
+  },
+  {
+    "class": "npc_drg_cameraman_cameraman_crookback",
+    "model": "models/cameraman_crookback_skibiditoilet.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 264.5,
+    "walkConfidence": "medium",
+    "walkName": "walk",
+    "run": 557.5,
+    "runConfidence": "medium",
+    "runName": "run"
+  },
+  {
+    "class": "npc_drg_cameraman_cameraman_crookback_rpg",
+    "model": "models/skbt_cameramancrookback_rpg.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 244.4,
+    "walkConfidence": "medium",
+    "walkName": "walk",
+    "run": 594.8,
+    "runConfidence": "medium",
+    "runName": "run"
+  },
+  {
+    "class": "npc_drg_cameraman_headphones",
+    "model": "models/cameraman_headphones.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 54.2,
+    "walkConfidence": "medium",
+    "walkName": "walk",
+    "run": 122.7,
+    "runConfidence": "medium",
+    "runName": "run"
+  },
+  {
+    "class": "npc_drg_cameraman_mechaboss",
+    "model": "models/cameraman_mecha_giant.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 581,
+    "walkConfidence": "medium",
+    "walkName": "walk",
+    "run": 1505.8,
+    "runConfidence": "medium",
+    "runName": "run"
+  },
+  {
+    "class": "npc_drg_cameraman_mechaboss_upgr",
+    "model": "models/cameramantitan_upgr.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 598.4,
+    "walkConfidence": "medium",
+    "walkName": "Walk",
+    "run": 1288.4,
+    "runConfidence": "medium",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_cameraman_mechaboss_upgr_v2",
+    "model": "models/cameramantitan_upgr_v2.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 598.4,
+    "walkConfidence": "medium",
+    "walkName": "Walk",
+    "run": 1288.4,
+    "runConfidence": "medium",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_cameraman_speaker_spider",
+    "model": "models/cameraman_speakerspider.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 526.4,
+    "walkConfidence": "medium",
+    "walkName": "Walk",
+    "run": 1754.2,
+    "runConfidence": "medium",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_cameraman_tripod",
+    "model": "models/camera_tripod.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 94.8,
+    "walkConfidence": "medium",
+    "walkName": "walk_all",
+    "run": 194.4,
+    "runConfidence": "medium",
+    "runName": "fastwalk_all"
+  },
+  {
+    "class": "npc_drg_cameramanoriginal_skibiditoilet",
+    "model": "models/cameramanoriginal_skibiditoilet.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 54.2,
+    "walkConfidence": "medium",
+    "walkName": "walk",
+    "run": 122.7,
+    "runConfidence": "medium",
+    "runName": "run"
+  },
+  {
+    "class": "npc_drg_cameramanscientist",
+    "model": "models/cameramanscientist.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 54.2,
+    "walkConfidence": "medium",
+    "walkName": "walk",
+    "run": 122.7,
+    "runConfidence": "medium",
+    "runName": "run"
+  },
+  {
+    "class": "npc_drg_cameraplungersman",
+    "model": "models/cameraplungersman.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 55.4,
+    "walkConfidence": "medium",
+    "walkName": "walk",
+    "run": 98.8,
+    "runConfidence": "medium",
+    "runName": "run"
+  },
+  {
+    "class": "npc_drg_cameraplungersman_upgrade",
+    "model": "models/cameraplungersman_upgrade.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 54.2,
+    "walkConfidence": "medium",
+    "walkName": "walk",
+    "run": 122.7,
+    "runConfidence": "medium",
+    "runName": "run"
+  },
+  {
+    "class": "npc_drg_dark_boombox_man",
+    "model": "models/boomboxman_new.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 54.2,
+    "walkConfidence": "medium",
+    "walkName": "walk",
+    "run": 122.7,
+    "runConfidence": "medium",
+    "runName": "run"
+  },
+  {
+    "class": "npc_drg_defensive_toilet",
+    "model": "models/bendu/skibidi_defensive.mdl",
+    "scale": 1.5,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_gman_skibidi_upg2.0",
+    "model": "models/upggman2.0.mdl",
+    "scale": 1.25,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_headcrab",
+    "model": null,
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_heli_rocket_toilet",
+    "model": "models/helirockettoilet.mdl",
+    "scale": 1,
+    "flight": true,
+    "status": "vuelo, se conserva el balance aéreo"
+  },
+  {
+    "class": "npc_drg_jetpack_laser_toilet",
+    "model": "models/jetpack_laser_toilet.mdl",
+    "scale": 1,
+    "flight": true,
+    "status": "vuelo, se conserva el balance aéreo"
+  },
+  {
+    "class": "npc_drg_skbt_astodetainer",
+    "model": "models/skbt_astrodetainer.mdl",
+    "scale": 2,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skbt_cameraman_charged",
+    "model": "models/skbt_cameraman_toxic_charged.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 681.6,
+    "walkConfidence": "medium",
+    "walkName": "Walk",
+    "run": 1815.2,
+    "runConfidence": "medium",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_skbt_darkspeakerman",
+    "model": "models/skbt_agentboombox.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 80.7,
+    "walkConfidence": "medium",
+    "walkName": "Walk",
+    "run": 159,
+    "runConfidence": "medium",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_skbt_djy_upgr",
+    "model": "models/skbt_dj_upgr.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 805,
+    "walkConfidence": "medium",
+    "walkName": "Walk",
+    "run": 1341.7,
+    "runConfidence": "medium",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_skbt_gman_shield",
+    "model": "models/skbt_gman_resurected_shield.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skbt_jacksontoilet",
+    "model": "models/skbt_jacksontoilet.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skbt_juggernautastrov2",
+    "model": "models/gas_mask_astro_upgr_hell_version.mdl",
+    "scale": 2,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skbt_laser_09",
+    "model": "models/bendu/skbt_laser_09.mdl",
+    "scale": 4,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skbt_scientist_upgr_small",
+    "model": "models/skbt_scientistspider_small.mdl",
+    "scale": 2,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 68.6,
+    "walkConfidence": "medium",
+    "walkName": "Walk",
+    "run": 114.3,
+    "runConfidence": "medium",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_skbt_scientist_upgr_small_mech",
+    "model": "models/skbt_scientistspider_mech.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skbt_scimech_lasers",
+    "model": "models/bendu/skbt_scimech_laser.mdl",
+    "scale": 2,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skbt_tvtitan_upgr",
+    "model": "models/skbt_tv_titan_upgr.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 565.7,
+    "walkConfidence": "medium",
+    "walkName": "Walk",
+    "run": 754.3,
+    "runConfidence": "medium",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_skib_glitch_cameramanplungersman",
+    "model": "models/skib_glitchycameramanplungersman.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skib_glitch_cameramanplungersman_calm",
+    "model": "models/skib_glitchycameramanplungersman.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibidi_acidbarrel",
+    "model": "models/skibidi_acidbarrel.mdl",
+    "scale": 4,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibidi_bombtank",
+    "model": "models/skibtoilet_bombrocket.mdl",
+    "scale": 1.4,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibidi_buzzsawgod",
+    "model": "models/skbt_buzzsawgod.mdl",
+    "scale": 2.7,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibidi_dj",
+    "model": "models/skibiditoilet_dj.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibidi_gman_mk2",
+    "model": "models/skibiditoilet_gman_mk2.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibidi_gman_mk3",
+    "model": "models/skibiditoilet_gman_mk3.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibidi_gman_upgr",
+    "model": "models/skibiditoilet_gman_upgr.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibidi_gman_upgr_broken",
+    "model": "models/skibiditoilet_gman_upgr_broken.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibidi_gman_upgr_mk4",
+    "model": "models/skibiditoilet_gman-toilet_mk4.mdl",
+    "scale": 4,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibidi_mafiaspider",
+    "model": "models/skbt_mafiaupgr.mdl",
+    "scale": 1.2,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 57.7,
+    "walkConfidence": "medium",
+    "walkName": "Walk",
+    "run": 96.2,
+    "runConfidence": "medium",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_skibidi_scientist_supgr",
+    "model": "models/skbt_scientistspider.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 479.3,
+    "walkConfidence": "medium",
+    "walkName": "Walk",
+    "run": 798.9,
+    "runConfidence": "medium",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_skibidi_scientist_upgr",
+    "model": "models/skibiditoilet_scientistupgr.mdl",
+    "scale": 4,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibidi_tri_acid_heli",
+    "model": "models/bendu/skibidi_tri_acid_heli.mdl",
+    "scale": 1,
+    "flight": true,
+    "status": "vuelo, se conserva el balance aéreo"
+  },
+  {
+    "class": "npc_drg_skibidi_tv_woman",
+    "model": "models/skibiditoilet_tv_woman.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 39.1,
+    "walkConfidence": "medium",
+    "walkName": "Walk",
+    "run": 142,
+    "runConfidence": "medium",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_skibidi_tvman",
+    "model": "models/skibiditoilet_tvman.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 60.4,
+    "walkConfidence": "medium",
+    "walkName": "Walk",
+    "run": 103.2,
+    "runConfidence": "medium",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_skibidi_tvman_knife",
+    "model": "models/tvmanknife.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 60.4,
+    "walkConfidence": "medium",
+    "walkName": "Walk",
+    "run": 103.2,
+    "runConfidence": "medium",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_skibidi_tvman_large",
+    "model": "models/skibiditoilet_tvman_large.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 57.3,
+    "walkConfidence": "medium",
+    "walkName": "Walk",
+    "run": 133.2,
+    "runConfidence": "medium",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_skibidibathtub_upgade",
+    "model": "models/skibidibathtub_upgade.mdl",
+    "scale": 4,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibidit_oven",
+    "model": "models/skibtoilet_ovenbig.mdl",
+    "scale": 0.6,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 7.9,
+    "walkConfidence": "medium",
+    "walkName": "walk",
+    "run": 18.5,
+    "runConfidence": "medium",
+    "runName": "run"
+  },
+  {
+    "class": "npc_drg_skibiditoilet",
+    "model": "models/over_skibiditoilet.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_3head",
+    "model": "models/skibiditoilet_3head.mdl",
+    "scale": 1.4,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_andrew",
+    "model": "models/over_skibiditoilet_andrew.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_arcticheli",
+    "model": "models/skibiditoilet_heli_balaclava.mdl",
+    "scale": 1,
+    "flight": true,
+    "status": "vuelo, se conserva el balance aéreo"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_astro_v1",
+    "model": "models/bendu/skibidi_astro_v1.mdl",
+    "scale": 1.3,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_bomber",
+    "model": "models/skibiditoilet_astrofigher.mdl",
+    "scale": 1,
+    "flight": true,
+    "status": "vuelo, se conserva el balance aéreo"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_bomber_big",
+    "model": "models/skibiditoilet_astrofigher_big.mdl",
+    "scale": 1,
+    "flight": true,
+    "status": "vuelo, se conserva el balance aéreo"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_bonesaw",
+    "model": "models/skibiditoilet_bonesaw.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_boney",
+    "model": "models/skibiditoilet_boney.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_boombox_bike",
+    "model": "models/boombox_bike_skibiditoilet.mdl",
+    "scale": 0.8,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 5.1,
+    "walkConfidence": "medium",
+    "walkName": "walk",
+    "run": 6.8,
+    "runConfidence": "medium",
+    "runName": "run"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_bulldozer",
+    "model": "models/skibiditoilet_bulldozer.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_bulldozer_mod",
+    "model": "models/skibiditoilet_bulldozer_modifed.mdl",
+    "scale": 0.9,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_butcher",
+    "model": "models/skibidireactive_butcher.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_cameragunnerrrg",
+    "model": "models/cameraupgrade.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 598.4,
+    "walkConfidence": "medium",
+    "walkName": "Walk",
+    "run": 1288.4,
+    "runConfidence": "medium",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_cameraman_crookback_ranged",
+    "model": "models/cameraman_crookback_ranged_skibiditoilet.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 264.5,
+    "walkConfidence": "medium",
+    "walkName": "walk",
+    "run": 679.6,
+    "runConfidence": "medium",
+    "runName": "run"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_cameraman_ranged",
+    "model": "models/cameraman_ranged_skibiditoilet.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 58.8,
+    "walkConfidence": "medium",
+    "walkName": "walk",
+    "run": 156.8,
+    "runConfidence": "medium",
+    "runName": "run"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_chicken",
+    "model": "models/chicken_skibiditoilet_mage.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 11.4,
+    "walkConfidence": "medium",
+    "walkName": "walk01",
+    "run": 112.3,
+    "runConfidence": "medium",
+    "runName": "run01"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_claw",
+    "model": "models/skibiditoilet_grabber.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 40.1,
+    "walkConfidence": "medium",
+    "walkName": "Walk"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_clawboss",
+    "model": "models/skibiditoilet_clawboss.mdl",
+    "scale": 1.7,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_cop",
+    "model": "models/skibiditoilet_cop.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_crazybald",
+    "model": "models/skibiditoilet_crazybald.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_erectus",
+    "model": "models/skibiditoilet_erectus.mdl",
+    "scale": 1.4,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 108.2,
+    "walkConfidence": "medium",
+    "walkName": "walk",
+    "run": 237.3,
+    "runConfidence": "medium",
+    "runName": "run"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_female",
+    "model": "models/skibiditoilet_female1.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_firebreather",
+    "model": "models/skibiditoilet_firebreather.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_flashlightcritical",
+    "model": "models/skibiditoilet_flashlightcritical.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_flyingparasite",
+    "model": "models/skibiditoilet_flyingparasite.mdl",
+    "scale": 1,
+    "flight": true,
+    "status": "vuelo, se conserva el balance aéreo"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_flyingsaw",
+    "model": "models/skibiditoilet_flyingsaw.mdl",
+    "scale": 1,
+    "flight": true,
+    "status": "vuelo, se conserva el balance aéreo"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_giantgman",
+    "model": "models/skibiditoilet_giantgman.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_glitchy",
+    "model": "models/skibiditoilet_glitch.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_gman",
+    "model": "models/skibiditoilet_gman.mdl",
+    "scale": 1.7,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_heli",
+    "model": "models/skibiditoilet_heli.mdl",
+    "scale": 1,
+    "flight": true,
+    "status": "vuelo, se conserva el balance aéreo"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_hydra",
+    "model": "models/skibidi_hydra.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 526.4,
+    "walkConfidence": "medium",
+    "walkName": "Walk",
+    "run": 1754.2,
+    "runConfidence": "medium",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_mafia",
+    "model": "models/skibiditoilet_mafia.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_multiskin",
+    "model": "models/skibiditoilet_randommale.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_over",
+    "model": "models/over_skibiditoilet_over.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_parasite",
+    "model": "models/skibiditoilet_parasite.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 128,
+    "walkConfidence": "high",
+    "walkName": "Walk",
+    "run": 256,
+    "runConfidence": "high",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_parasitev2",
+    "model": "models/skibiditoilet_parasitev2.mdl",
+    "scale": 1.4,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 179.2,
+    "walkConfidence": "high",
+    "walkName": "Walk",
+    "run": 358.4,
+    "runConfidence": "high",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_rocket",
+    "model": "models/skibiditoilet_rocket.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_rocketsunglasses",
+    "model": "models/skibiditoilet_rocketsunglasses.mdl",
+    "scale": 4,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_saint",
+    "model": "models/skibiditoilet_saint.mdl",
+    "scale": 2.5,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_scientist",
+    "model": "models/skibiditoilet_scientist.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_silent",
+    "model": "models/skibiditoilet_silent.mdl",
+    "scale": 1.3,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_speakerman",
+    "model": "models/speakermansmall_skibiditoilet.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 54.2,
+    "walkConfidence": "medium",
+    "walkName": "walk",
+    "run": 122.7,
+    "runConfidence": "medium",
+    "runName": "run"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_speakerman_ranged",
+    "model": "models/speakermansmall_ranged_skibiditoilet.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 58.8,
+    "walkConfidence": "medium",
+    "walkName": "walk",
+    "run": 156.8,
+    "runConfidence": "medium",
+    "runName": "run"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_staticface",
+    "model": "models/over_skibiditoilet_s.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_sunglasses",
+    "model": "models/skibiditoilet_sunglasses.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_swordsman",
+    "model": "models/skibiditoilet_swordsmaster.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 273.6,
+    "walkConfidence": "medium",
+    "walkName": "Walk",
+    "run": 1123.4,
+    "runConfidence": "medium",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_tactic",
+    "model": "models/skibiditoilet_tactical.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_terrorist_bomber",
+    "model": "models/skibiditoilet_bomberterrorist.mdl",
+    "scale": 1.3,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 103.3,
+    "walkConfidence": "medium",
+    "walkName": "walk",
+    "run": 103.3,
+    "runConfidence": "medium",
+    "runName": "run"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_terrorist_giant",
+    "model": "models/skibiditoilet_terrorist2_giant_ahmad.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_terrorist_phoenix",
+    "model": "models/skibiditoilet_terrorist2_ahmad.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_timetravel",
+    "model": "models/skibiditoilet_timetravel.mdl",
+    "scale": 1.3,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_trappropeller",
+    "model": "models/skibiditoilet_trappropeller.mdl",
+    "scale": 1.7,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_skibiditoilet_tripod",
+    "model": "models/skibidi_tripod.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 94.8,
+    "walkConfidence": "medium",
+    "walkName": "walk_all",
+    "run": 194.4,
+    "runConfidence": "medium",
+    "runName": "fastwalk_all"
+  },
+  {
+    "class": "npc_drg_speaker_heli",
+    "model": "models/speakermanheli_skibiditoilet.mdl",
+    "scale": 1,
+    "flight": true,
+    "status": "vuelo, se conserva el balance aéreo"
+  },
+  {
+    "class": "npc_drg_speakerman",
+    "model": "models/speakerman_skibiditoilet.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 251.3,
+    "walkConfidence": "medium",
+    "walkName": "walk",
+    "run": 576.3,
+    "runConfidence": "medium",
+    "runName": "run"
+  },
+  {
+    "class": "npc_drg_speakerman_mechaboss",
+    "model": "models/speakermanmecha_skibiditoilet.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 1014.3,
+    "walkConfidence": "medium",
+    "walkName": "walk",
+    "run": 1739,
+    "runConfidence": "medium",
+    "runName": "run"
+  },
+  {
+    "class": "npc_drg_speakermantitan_upgr",
+    "model": "models/skibiditoilet_speakerman_v2_of.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 791.9,
+    "walkConfidence": "medium",
+    "walkName": "Walk",
+    "run": 2142.6,
+    "runConfidence": "medium",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_speakermantitan_upgr_corrupted",
+    "model": "models/skibiditoilet_speakerman_v2_of.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 791.9,
+    "walkConfidence": "medium",
+    "walkName": "Walk",
+    "run": 2142.6,
+    "runConfidence": "medium",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_testhuman",
+    "model": null,
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_testnextbot",
+    "model": null,
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_testsprite",
+    "model": null,
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_toiletcamera_spy",
+    "model": "models/skibiditoilet_camera_spy.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_tvman_mechaboss",
+    "model": "models/tvman_mecha_giant.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 602.1,
+    "walkConfidence": "medium",
+    "walkName": "Walk",
+    "run": 1279.3,
+    "runConfidence": "medium",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_tvman_mechaboss_mk2",
+    "model": "models/skibiditoilet_tv_titan_mk2.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  },
+  {
+    "class": "npc_drg_tvman_mechaboss_v2",
+    "model": "models/tvman_mecha_giant_v2.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 996.9,
+    "walkConfidence": "medium",
+    "walkName": "Walk",
+    "run": 1293,
+    "runConfidence": "medium",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_tvman_mechaboss_v2_speaker",
+    "model": "models/tvman_mecha_giant_v2.mdl",
+    "scale": 1,
+    "flight": false,
+    "status": "estimación disponible",
+    "walk": 996.9,
+    "walkConfidence": "medium",
+    "walkName": "Walk",
+    "run": 1293,
+    "runConfidence": "medium",
+    "runName": "Run"
+  },
+  {
+    "class": "npc_drg_zombie",
+    "model": null,
+    "scale": 1,
+    "flight": false,
+    "status": "sin evidencia suficiente"
+  }
+]

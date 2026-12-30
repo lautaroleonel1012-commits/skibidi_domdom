@@ -1,0 +1,13 @@
+-- Per-class adaptations. Add entries using the class names in audit.json.
+-- Values below are examples and are not values from the original addon.
+-- Each action may define damage, range, windup, cooldown, animation and effect.
+-- Optional onStart/onImpact functions receive a context with actor, profile,
+-- kind and, on impact, victim. They run on the server.
+return {
+    -- ["npc_drg_example"] = {
+    --     [1] = {damage=25, range=70, windup=0.35, cooldown=1.1,
+    --         animation="attack", effect="example_effect"},
+    --     onStart = function(ctx) end,
+    --     onImpact = function(ctx) end
+    -- }
+}

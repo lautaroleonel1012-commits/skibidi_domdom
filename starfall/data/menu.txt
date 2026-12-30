@@ -1,0 +1,155 @@
+-- Client HUD for the owner. Images are loaded only for the visible page.
+local profiles = require("data/profiles.txt")
+local images = require("data/menu_images.txt")
+local base = "https://raw.githubusercontent.com/lautaroleonel1012-commits/skibidi_domdom/main/materials/entities/"
+local page, focus, applied = 1, 1, 1
+local opened, mouseWasDown, mats, loadIndex, nextLoad = false, false, {}, 1, 0
+local perPage = 6
+local titleFont = render.createFont("Trebuchet MS", 25, 700, true)
+local bodyFont = render.createFont("Trebuchet MS", 17, 500, true)
+local smallFont = render.createFont("Trebuchet MS", 14, 500, true)
+local bg = Color(16, 23, 32, 246)
+local card = Color(34, 46, 60, 255)
+local accent = Color(48, 189, 198, 255)
+local white = Color(232, 240, 246, 255)
+local muted = Color(155, 177, 193, 255)
+local dark = Color(12, 20, 28, 255)
+local function clearImages()
+    for _, mat in pairs(mats) do
+        if mat then pcall(function() mat:destroy() end) end
+    end
+    mats, loadIndex, nextLoad = {}, 1, 0
+end
+local function changePage(p)
+    p = math.max(1, math.min(math.ceil(#profiles / perPage), p))
+    if p ~= page then page = p clearImages() end
+end
+local function send(action, index)
+    net.start("menu_action")
+    net.writeUInt(action, 4)
+    net.writeUInt(index or 0, 16)
+    net.send()
+end
+local function encode(s)
+    return (s:gsub("([^%w%-%._~])", function(c) return string.format("%%%02X", string.byte(c)) end))
+end
+net.receive("menu_state", function()
+    local show, index = net.readBool(), net.readUInt(16)
+    if index >= 1 and index <= #profiles then applied, focus = index, index end
+    if show ~= opened then
+        opened = show
+        clearImages()
+        mouseWasDown = true
+        pcall(input.enableCursor, show)
+    end
+    if show then changePage(math.floor((focus - 1) / perPage) + 1) end
+end)
+hook.add("Removed", "shk_menu_cleanup", function()
+    if opened then pcall(input.enableCursor, false) end
+    clearImages()
+end)
+hook.add("Think", "shk_menu_images", function()
+    if not opened or timer.curtime() < nextLoad or loadIndex > perPage then return end
+    local i = (page - 1) * perPage + loadIndex
+    loadIndex = loadIndex + 1
+    nextLoad = timer.curtime() + 0.35
+    local name = profiles[i] and images[profiles[i].class]
+    if name then
+        local ok, mat = pcall(render.createMaterial, base .. encode(name))
+        if ok and mat then mats[i] = mat end
+    end
+end)
+local function rect(c, x, y, w, h)
+    render.setColor(c)
+    render.drawRect(x, y, w, h)
+end
+local function text(font, color, x, y, value)
+    render.setFont(font)
+    render.setColor(color)
+    render.drawText(x, y, tostring(value))
+end
+local function lines(s, limit)
+    local out, line = {}, ""
+    for word in tostring(s):gmatch("%S+") do
+        if #line > 0 and #line + #word + 1 > limit then
+            out[#out + 1], line = line, ""
+        end
+        line = line == "" and word or (line .. " " .. word)
+    end
+    if line ~= "" then out[#out + 1] = line end
+    return out
+end
+hook.add("drawhud", "shk_menu", function()
+    if not opened then return end
+    local sw, sh = render.getResolution()
+    local scale = math.min(sw / 990, sh / 640)
+    local ox, oy = (sw - 940 * scale) / 2, (sh - 590 * scale) / 2
+    local mx, my = input.getCursorPos()
+    mx, my = (mx - ox) / scale, (my - oy) / scale
+    -- Coordinates are in a 940 by 590 panel, scaled to the screen.
+    local function box(c, x, y, w, h)
+        rect(c, ox + x * scale, oy + y * scale, w * scale, h * scale)
+    end
+    local function label(font, c, x, y, s)
+        text(font, c, ox + x * scale, oy + y * scale, s)
+    end
+    local hits = {}
+    local function hit(x, y, w, h, fn)
+        hits[#hits + 1] = {x=x, y=y, w=w, h=h, fn=fn}
+    end
+    local function inside(x, y, w, h)
+        return mx >= x and mx < x + w and my >= y and my < y + h
+    end
+    local function button(x, y, w, caption, fn)
+        box(inside(x, y, w, 38) and accent or card, x, y, w, 38)
+        label(smallFont, white, x + 10, y + 10, caption)
+        hit(x, y, w, 38, fn)
+    end
+    box(bg, 0, 0, 940, 590)
+    box(accent, 0, 0, 940, 4)
+    label(titleFont, white, 24, 15, "SHKIBIDI  /  Selector de NPC")
+    label(smallFont, muted, 25, 49, "Elegí un perfil y aplicalo antes de ejecutar una acción.")
+    button(856, 16, 60, "Cerrar", function() send(0) end)
+    for slot = 1, perPage do
+        local i = (page - 1) * perPage + slot
+        local p = profiles[i]
+        if p then
+            local x, y = 24 + ((slot - 1) % 3) * 300, 85 + math.floor((slot - 1) / 3) * 165
+            box(i == focus and accent or card, x, y, 290, 154)
+            box(card, x + 2, y + 2, 286, 150)
+            box(dark, x + 10, y + 12, 96, 96)
+            if mats[i] then
+                render.setColor(white)
+                render.setMaterial(mats[i])
+                render.drawTexturedRect(ox + (x + 10) * scale, oy + (y + 12) * scale, 96 * scale, 96 * scale)
+                render.setMaterial(nil)
+            else
+                label(smallFont, muted, x + 17, y + 48, "Sin imagen")
+            end
+            label(smallFont, muted, x + 116, y + 11, "#" .. i)
+            for j, line in ipairs(lines(p.name, 19)) do
+                if j <= 4 then label(bodyFont, white, x + 116, y + 34 + (j - 1) * 19, line) end
+            end
+            if applied == i then label(smallFont, accent, x + 10, y + 122, "Aplicado") end
+            hit(x, y, 290, 154, function() focus = i end)
+        end
+    end
+    local pages = math.ceil(#profiles / perPage)
+    button(24, 425, 94, "< Anterior", function() changePage(page - 1) end)
+    label(bodyFont, white, 135, 434, page .. " / " .. pages)
+    button(210, 425, 94, "Siguiente >", function() changePage(page + 1) end)
+    button(326, 425, 140, "Aplicar perfil", function() send(1, focus) end)
+    label(smallFont, muted, 24, 481, "Acciones sobre el perfil aplicado")
+    button(24, 505, 130, "Crear NPC", function() send(2) end)
+    button(166, 505, 130, "Controlar", function() send(3) end)
+    button(308, 505, 130, "Soltar", function() send(4) end)
+    button(450, 505, 130, "Retirar", function() send(5) end)
+    label(smallFont, muted, 24, 558, "Abrir o cerrar desde el chat con /shk menu")
+    local down = input.isMouseDown(MOUSE.LEFT or MOUSE.MOUSE_LEFT or 107)
+    if down and not mouseWasDown then
+        for _, h in ipairs(hits) do
+            if inside(h.x, h.y, h.w, h.h) then h.fn() break end
+        end
+    end
+    mouseWasDown = down
+end)
