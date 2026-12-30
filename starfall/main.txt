@@ -22,6 +22,7 @@ if SERVER then
     wire.ports.Serial = 0
     local serial, selected, bot, botProfile = 0, 1, nil, nil
     local possessed, queue, active, sent = false, {}, nil, {}
+    local confirmedModels = {}
     local menuOpen, nextMenuAction = false, 0
     local vitals, flightOn = nil, false
     local lastSelection, lastCommand = 0, 0
@@ -36,6 +37,11 @@ if SERVER then
     local function status(s)
         wire.ports.Status = s
         print("[SHKIBIDI] " .. s)
+        if menuOpen then
+            net.start("menu_notice")
+            net.writeString(tostring(s):sub(1, 180))
+            net.send(owner())
+        end
     end
     local function valid(e) return e ~= nil and e:isValid() end
     local function clamp(n, lo, hi) return math.max(lo, math.min(hi, n)) end
@@ -43,8 +49,11 @@ if SERVER then
         return string.lower((s or ""):gsub("\\", "/"):gsub("%.vmt$", ""))
     end
     local function permittedUrl(url)
-        return type(url) == "string" and url:sub(1, #base) == base
-            and url:sub(-4):lower() == ".zip" and not url:find("[%c%s]")
+        if type(url) ~= "string" or url:sub(1, #base) ~= base then return false end
+        local relative = url:sub(#base + 1)
+        return not relative:find("..", 1, true)
+            and (relative:match("^zips/models/[%w_.%-]+%.zip$") ~= nil
+                or relative:match("^zips/particles/[%w_.%-]+%.zip$") ~= nil)
     end
     local function publish(stage, url, model)
         wire.ports.LoadUrl = url or ""
@@ -69,16 +78,20 @@ if SERVER then
         playerVisual = model
         sendVisual()
     end
-    local function enqueue(zip, model, force)
+    local function enqueue(zip, model, force, probePath)
         local z = zipIndex[zip]
         if not z or not permittedUrl(z.url) then status("ZIP no válido: " .. tostring(zip)) return end
+        if probePath and confirmedModels[probePath] then
+            if model and possessed then showPlayerModel(model) end
+            return
+        end
         if not force and sent[z.url] and not model then return end
         if not force and active and active.url == z.url then return end
         if not force then
             for _, item in ipairs(queue) do if item.url == z.url then return end end
         end
         if #queue >= 64 then status("Cola de descarga llena") return end
-        queue[#queue + 1] = {url = z.url, model = model}
+        queue[#queue + 1] = {url = z.url, model = model, probePath = probePath, zip = zip}
     end
     local function modelRecord(p)
         for _, name in ipairs(p.models) do
@@ -122,8 +135,8 @@ if SERVER then
         local r = modelRecord(p)
         if r and r.localModel then
             if possessed then showPlayerModel(r.path) end
-        elseif r then enqueue(r.zip, possessed and r.path or nil, true) end
-        if possessed and not (r and r.localModel) then sendVisual() end
+        elseif r then enqueue(r.zip, possessed and r.path or nil, true, r.path) end
+        if possessed and not playerVisual then sendVisual() end
         if p.effects[1] then queueEffect(p.effects[1]) end
         status(i .. " / " .. #profiles .. "  " .. p.name ..
             (r and "" or " [sin modelo indexado]"))
@@ -380,6 +393,19 @@ if SERVER then
         local correction = vertical - ply:getVelocity().z + gravity * dt
         ply:setVelocity(Vector(0, 0, correction))
     end
+    local function retryResources()
+        local p = profiles[selected]
+        local r = modelRecord(p)
+        queue, active = {}, nil
+        if r and not r.localModel then
+            confirmedModels[r.path] = nil
+            local z = zipIndex[r.zip]
+            if z then sent[z.url] = nil end
+            enqueue(r.zip, possessed and r.path or nil, true, r.path)
+        end
+        if p.effects[1] then queueEffect(p.effects[1]) end
+        status("Reintentando recursos del perfil sin retirar el NPC")
+    end
     local function command(c)
         if c == 1 then spawnBot()
         elseif c == 2 then
@@ -399,7 +425,7 @@ if SERVER then
             removeBot()
             status("NPC retirado")
         elseif c >= 5 and c <= 7 then attack(c - 4)
-        elseif c == 8 then selectProfile(selected)
+        elseif c == 8 then retryResources()
         elseif c == 9 then
             local p = profiles[selected]
             if #p.effects > 0 then
@@ -445,7 +471,13 @@ if SERVER then
         nextMenuAction = now + 0.2
         if action == 0 then setMenu(false)
         elseif action == 1 and profiles[index] then selectProfile(index) menuState(ply)
-        elseif action >= 2 and action <= 5 then command(action - 1) end
+        elseif action >= 2 and action <= 5 then command(action - 1)
+        elseif action == 6 then command(8) end
+    end)
+    net.receive("model_probe_result", function(_, ply)
+        if ply ~= owner() or not active or not active.probePath then return end
+        local token = net.readUInt(32)
+        if token == active.token then active.ready = true end
     end)
     net.receive("visual_ready", function(_, ply)
         if ply ~= owner() or not possessed or not playerVisual or playerAppearance then return end
@@ -465,6 +497,16 @@ if SERVER then
     hook.add("PlayerSay", "shk_commands", function(ply, msg)
         if ply ~= owner() then return end
         if msg == "/shk menu" then setMenu(not menuOpen) return "" end
+        local query = msg:match("^/shk find%s+(.+)$")
+        if query or msg == "/shk find" then
+            setMenu(true)
+            if menuOpen then
+                net.start("menu_filter")
+                net.writeString((query or ""):gsub("[%c]", ""):sub(1, 48))
+                net.send(ply)
+            end
+            return ""
+        end
         local n = msg:match("^/shk select (%d+)$")
         if n then selectProfile(tonumber(n)) return "" end
         local page = msg:match("^/shk list%s*(%d*)$")
@@ -507,19 +549,32 @@ if SERVER then
             lastCommand = cmd
             if cmd > 0 then command(math.floor(cmd)) end
         end
-        if active and now >= active.deadline then
-            if active.model and not active.displayed then
-                showPlayerModel(active.model)
-                active.displayed, active.deadline = true, now + 5
+        if active and active.ready then
+            sent[active.url] = true
+            confirmedModels[active.probePath] = true
+            if active.model and possessed then showPlayerModel(active.model) end
+            active = nil
+        elseif active and now >= active.deadline then
+            if active.probePath then
+                status("No se confirmó el modelo en tu cliente. Usá /shk retry.")
             else
+                -- PAC3 does not report completion for material-only ZIPs.
                 sent[active.url] = true
-                active = nil
             end
+            active = nil
         end
         if not active and #queue > 0 then
             active = table.remove(queue, 1)
-            active.deadline = now + 12
+            active.deadline = now + (active.probePath and 45 or 12)
             publish(1, active.url, "")
+            status(active.probePath and "Esperando el modelo en tu caché" or "Solicitando materiales a PAC3")
+            if active.probePath then
+                active.token = serial
+                net.start("model_probe")
+                net.writeUInt(active.token, 32)
+                net.writeString(active.probePath)
+                net.send(owner())
+            end
         end
         if pendingAttack and now >= pendingAttack.impact then
             local a = pendingAttack
@@ -584,76 +639,17 @@ if SERVER then
             end
         end
     end)
-    -- Refresh the compact bundled indexes from the published JSON when available.
-    -- Only the existing trusted repository is accepted for ZIP URLs.
-    local function refresh()
-        -- The particle index includes 21 MB of KV2. Decode only the top-level
-        -- sections needed here, within Starfall's default JSON size limit.
-        local function section(body, key, following)
-            local start = body:find('"' .. key .. '"%s*:')
-            if not start then return nil end
-            local stop = body:find('"' .. following .. '"%s*:', start + #key + 3)
-            if not stop then return nil end
-            local fragment = body:sub(start, stop - 1):gsub(",%s*$", "")
-            local ok, value = pcall(json.decode, "{" .. fragment .. "}", true)
-            return ok and value and value[key] or nil
-        end
-        local function fetch(url, apply)
-            local ok, err = pcall(function()
-                http.get(base .. url, function(body, _, _, code)
-                    if code ~= 200 or #body > 30000000 then status("Índice remoto no disponible: " .. url) return end
-                    local applied, why = pcall(apply, body)
-                    if not applied then status("Índice remoto incompatible: " .. tostring(why)) end
-                end, function() status("Sin acceso al índice remoto: " .. url) end)
-            end)
-            if not ok then status("HTTP no disponible: " .. tostring(err)) end
-        end
-        fetch("models/models.json", function(body)
-            if not body:find('"format"%s*:%s*"shkibidi_models"') then error("Formato de modelos") end
-            local models = assert(section(body, "models", "warnings"), "Sección models")
-            local zips = {}
-            for name, url in body:gmatch('"([^"]+%.zip)"%s*:%s*{%s*"url"%s*:%s*"([^"]+)"') do
-                if permittedUrl(url) then zips[name] = {url=url} end
-            end
-            local m = {}
-            for name, records in pairs(models) do
-                local rows = {}
-                for _, r in ipairs(records) do
-                    if r.modelPath and (zips[r.zip] or zipIndex[r.zip]) then
-                        rows[#rows + 1] = {zip=r.zip, path=r.modelPath,
-                            warnings=#(r.cacheWarnings or {}), unresolved=#(r.unresolvedDependencies or {})}
-                    end
-                end
-                table.sort(rows, function(a,b)
-                    if a.warnings ~= b.warnings then return a.warnings < b.warnings end
-                    return a.unresolved < b.unresolved
-                end)
-                m[normalize(name)] = rows
-            end
-            modelIndex = m
-            for k,v in pairs(zips) do zipIndex[k] = v end
-            status("Índice de modelos actualizado")
-        end)
-        fetch("particles/particles.json", function(body)
-            if not body:find('"format"%s*:%s*"shkibidi_particles"') then error("Formato de partículas") end
-            local particleRows = assert(section(body, "particleIndex", "zipIndexVersion"), "Sección particleIndex")
-            local materialRows = assert(section(body, "materialFiles", "unresolvedAssets"), "Sección materialFiles")
-            local zipRows = assert(section(body, "zipFiles", "materialFiles"), "Sección zipFiles")
-            local p, m, z = {}, {}, {}
-            for name, rows in pairs(particleRows) do p[normalize(name)] = rows end
-            for name, r in pairs(materialRows) do
-                m[normalize(name)] = {zip=r.zip, path=r.materialPath}
-            end
-            for name, r in pairs(zipRows) do if permittedUrl(r.url) then z[name] = {url=r.url} end end
-            particleIndex, materialIndex = p, m
-            for k,v in pairs(z) do zipIndex[k] = v end
-            status("Índice de partículas actualizado")
-        end)
-    end
-    refresh()
+    -- The bundled indexes remain active until the complete remote catalog is validated.
+    require("data/catalog_loader.txt").start(base, resources, permittedUrl, function(catalog)
+        modelIndex, particleIndex, zipIndex, materialIndex =
+            catalog.models, catalog.particles, catalog.zips, catalog.materials
+    end, status)
     selectProfile(1)
 else
-    if player() == owner() then require("data/menu.txt") end
+    if player() == owner() then
+        require("data/menu.txt")
+        require("data/model_probe.txt")
+    end
     local visual, visualPath, visualScale, holo, retry, attempts = nil, nil, 1, nil, 0, 0
     local walkName, runName, walkRate, runRate, runThreshold = "walk", "run", 1, 1, 130
     local currentAnim, animUntil = nil, 0
@@ -718,17 +714,21 @@ else
         end
         if visual and not visual:isValid() then clearVisual() end
         if visual and not holo and now >= retry and attempts < 24 then
-            attempts, retry = attempts + 1, now + 5
-            local s = visualScale
-            local ok, h = pcall(function()
-                return hologram.create(visual:getPos(), visual:getAngles(), visualPath, Vector(s,s,s))
-            end)
-            if ok and h then
-                holo = h
-                if visual == player() then
-                    net.start("visual_ready")
-                    net.writeString(visualPath)
-                    net.send()
+            retry = now + 5
+            local checked, exists = pcall(game.modelExists, visualPath)
+            if checked and exists then
+                attempts = attempts + 1
+                local s = visualScale
+                local ok, h = pcall(function()
+                    return hologram.create(visual:getPos(), visual:getAngles(), visualPath, Vector(s,s,s))
+                end)
+                if ok and h then
+                    holo = h
+                    if visual == player() then
+                        net.start("visual_ready")
+                        net.writeString(visualPath)
+                        net.send()
+                    end
                 end
             end
         end

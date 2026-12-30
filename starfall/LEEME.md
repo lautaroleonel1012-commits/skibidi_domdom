@@ -17,13 +17,17 @@ No hace falta crear una segunda pieza Model ni copiar otro ID. Si querés evitar
 
 Escribí `/shk menu` en el chat para abrir o cerrar el HUD. Elegí una tarjeta, pulsá **Aplicar perfil** y después **Crear NPC** o **Controlar**. **Soltar** termina el control y **Retirar** elimina el NPC activo. Las tarjetas sin imagen muestran un marcador. Si falla la descarga de imágenes, los nombres siguen disponibles.
 
+Para filtrar por nombre o clase, escribí `/shk find titan` en el chat. El menú se abre con los resultados. `/shk find` muestra todos los perfiles. La vista previa presenta vida, movimiento y salto del perfil enfocado. **Reintentar** vuelve a solicitar los recursos sin retirar el NPC activo.
+
 También siguen disponibles los comandos `/shk select 12`, `/shk spawn`, `/shk possess`, `/shk release`, `/shk remove`, `/shk primary`, `/shk secondary`, `/shk special`, `/shk retry`, `/shk fx`, `/shk fly` y `/shk stats`.
 
 En control, las teclas originales de ataque principal, secundario y recarga activan las acciones disponibles. El vuelo se activa con `/shk fly` en perfiles voladores. El chip intenta restaurar el color y modo de render del jugador al salir del control. Ocultar el modelo del jugador requiere permisos de Starfall.
 
 ## Descargas y límites
 
-Los índices publicados contienen las rutas de caché y las URL de los ZIP. El chip intenta actualizarlos por HTTP y conserva sus datos incluidos como respaldo. PAC3 no confirma la finalización de la descarga al chip. El prototipo espera 12 segundos antes de solicitar el modelo y permite reintentar con `/shk retry`. La disponibilidad de los modelos, materiales y animaciones depende de cada cliente y de que los índices coincidan con los ZIP publicados.
+El chip solicita `starfall/catalog.json` por HTTP y valida la versión, las rutas, las referencias y la revisión de las recetas antes de usarlo. Mientras tanto conserva los índices incluidos. Si el catálogo falla, sigue usando esos datos.
+
+Para un modelo remoto, el cliente del dueño comprueba si la ruta aparece en su caché. Si no se confirma en 45 segundos, el chip informa el fallo y permite reintentar con `/shk retry`. Los ZIP de materiales siguen usando una espera de 12 segundos porque PAC3 no informa su finalización al chip. La comprobación del modelo no verifica la integridad del ZIP ni confirma que otros clientes tengan todos los recursos.
 
 Para modelos remotos, el servidor usa un cuerpo de apoyo para el NextBot y los clientes intentan mostrar el holograma. La colisión del cuerpo de apoyo puede diferir del modelo visible. La entrada Wire **Ghost** permite ocultar ese cuerpo. Si los permisos o la caché impiden crear el holograma, revisá el cliente antes de activar Ghost.
 
@@ -34,6 +38,7 @@ Para modelos remotos, el servidor usa un cuerpo de apoyo para el NextBot y los c
 - `data/menu_images.txt` relaciona clases con imágenes de `materials/entities`.
 - `audit.json` registra la extracción de perfiles.
 - `tools/prepare_starfall.js` regenera perfiles y recetas desde el addon.
+- `tools/validate_catalog.js` revisa el catálogo y la revisión de recetas. Ejecutá `node tools/validate_catalog.js ..` desde `starfall` para verificar también el SHA-256 de los ZIP del repositorio.
 
 La IA y los efectos son aproximaciones. Las habilidades personalizadas y las transformaciones complejas de DrGBase siguen pendientes de adaptación. Los efectos se reconstruyen con sprites a partir de algunos valores KV2. Los perfiles con recursos ausentes conservan esas limitaciones.
 

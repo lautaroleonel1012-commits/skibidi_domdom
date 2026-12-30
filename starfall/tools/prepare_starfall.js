@@ -88,6 +88,29 @@ for(const f of fs.readdirSync(entityDir).filter(f=>/^npc_drg_.*\.lua$/i.test(f))
   profiles.push(prof); audit.push({class:prof.class,models:ms.length,matchedModels:ms.filter(x=>modelMap[x]?.length).length,effects:effects.length,customHooks:prof.custom.length});
 }
 moduleFile('profiles',profiles); moduleFile('resources',{models:modelMap,particles:particleMap,zips:zipMap,materials:materialMap,pcfs:pcfLookup});
+const imageDir=path.join(root,'materials','entities');
+if(fs.existsSync(imageDir)) {
+  const images=new Map();
+  for(const name of fs.readdirSync(imageDir).sort()) {
+    const match=name.match(/^(.+)\.(png|jpg|jpeg)$/i);
+    if(match)images.set(norm(match[1]),name);
+  }
+  const menuImages={};
+  for(const p of profiles)if(images.has(norm(p.class)))menuImages[p.class]=images.get(norm(p.class));
+  moduleFile('menu_images',menuImages);
+}
+// The runtime downloads this compact catalog rather than the full KV2 index.
+// Bind it to the recipes bundled in the chip so incompatible updates are rejected.
+const recipeHash=require('crypto').createHash('sha256');
+for(const name of recipeFiles) {
+  recipeHash.update(name+'\0');
+  recipeHash.update(fs.readFileSync(path.join(data,name+'.txt')));
+}
+const revision=recipeHash.digest('hex');
+moduleFile('catalog_revision',revision);
+const catalog={format:'shkibidi_starfall_catalog',version:1,revision,
+  models:modelMap,particles:particleMap,zips:zipMap,materials:materialMap,pcfs:pcfLookup};
+fs.writeFileSync(path.join(out,'catalog.json'),JSON.stringify(catalog),'utf8');
 const missingRecipes=[];
 for(const [name,rs] of Object.entries(particles.particleIndex)) for(const r of rs) {
   if(!recipeIds[r.pcf]?.has(r.id))missingRecipes.push({name,pcf:r.pcf,id:r.id});

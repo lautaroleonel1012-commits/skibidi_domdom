@@ -1,10 +1,31 @@
 -- Client HUD for the owner. Images are loaded only for the visible page.
 local profiles = require("data/profiles.txt")
 local images = require("data/menu_images.txt")
+local balance = require("data/balance.txt")
+local motion = require("data/motion_speeds.txt")
+local statsCache = {}
 local base = "https://raw.githubusercontent.com/lautaroleonel1012-commits/skibidi_domdom/main/materials/entities/"
 local page, focus, applied = 1, 1, 1
 local opened, mouseWasDown, mats, loadIndex, nextLoad = false, false, {}, 1, 0
 local perPage = 6
+local visible, query, notice = {}, "", ""
+local function rebuild(search)
+    query = tostring(search or ""):lower()
+    visible = {}
+    for i, p in ipairs(profiles) do
+        if query == "" or (p.name or ""):lower():find(query, 1, true)
+            or (p.class or ""):lower():find(query, 1, true) then
+            visible[#visible + 1] = i
+        end
+    end
+end
+local function focusPage()
+    for slot, i in ipairs(visible) do
+        if i == focus then return math.floor((slot - 1) / perPage) + 1 end
+    end
+    return 1
+end
+rebuild("")
 local titleFont = render.createFont("Trebuchet MS", 25, 700, true)
 local bodyFont = render.createFont("Trebuchet MS", 17, 500, true)
 local smallFont = render.createFont("Trebuchet MS", 14, 500, true)
@@ -21,7 +42,7 @@ local function clearImages()
     mats, loadIndex, nextLoad = {}, 1, 0
 end
 local function changePage(p)
-    p = math.max(1, math.min(math.ceil(#profiles / perPage), p))
+    p = math.max(1, math.min(math.max(1, math.ceil(#visible / perPage)), p))
     if p ~= page then page = p clearImages() end
 end
 local function send(action, index)
@@ -41,8 +62,19 @@ net.receive("menu_state", function()
         clearImages()
         mouseWasDown = true
         pcall(input.enableCursor, show)
+        if not show then rebuild("") page, notice = 1, "" end
     end
-    if show then changePage(math.floor((focus - 1) / perPage) + 1) end
+    if show then changePage(focusPage()) end
+end)
+net.receive("menu_filter", function()
+    local search = net.readString()
+    rebuild(search:sub(1, 48))
+    page = 1
+    focus = visible[1]
+    clearImages()
+end)
+net.receive("menu_notice", function()
+    notice = net.readString():sub(1, 180)
 end)
 hook.add("Removed", "shk_menu_cleanup", function()
     if opened then pcall(input.enableCursor, false) end
@@ -50,10 +82,10 @@ hook.add("Removed", "shk_menu_cleanup", function()
 end)
 hook.add("Think", "shk_menu_images", function()
     if not opened or timer.curtime() < nextLoad or loadIndex > perPage then return end
-    local i = (page - 1) * perPage + loadIndex
+    local i = visible[(page - 1) * perPage + loadIndex]
     loadIndex = loadIndex + 1
     nextLoad = timer.curtime() + 0.35
-    local name = profiles[i] and images[profiles[i].class]
+    local name = i and profiles[i] and images[profiles[i].class]
     if name then
         local ok, mat = pcall(render.createMaterial, base .. encode(name))
         if ok and mat then mats[i] = mat end
@@ -108,11 +140,18 @@ hook.add("drawhud", "shk_menu", function()
     box(bg, 0, 0, 940, 590)
     box(accent, 0, 0, 940, 4)
     label(titleFont, white, 24, 15, "SHKIBIDI  /  Selector de NPC")
-    label(smallFont, muted, 25, 49, "Elegí un perfil y aplicalo antes de ejecutar una acción.")
+    label(smallFont, muted, 25, 49, query == "" and "Buscá con /shk find nombre desde el chat."
+        or ("Filtro: " .. query .. "  |  " .. #visible .. " resultados"))
+    if query ~= "" then
+        button(740, 16, 108, "Quitar filtro", function()
+            rebuild("") page, focus = 1, applied
+            changePage(focusPage()) clearImages()
+        end)
+    end
     button(856, 16, 60, "Cerrar", function() send(0) end)
     for slot = 1, perPage do
-        local i = (page - 1) * perPage + slot
-        local p = profiles[i]
+        local i = visible[(page - 1) * perPage + slot]
+        local p = i and profiles[i]
         if p then
             local x, y = 24 + ((slot - 1) % 3) * 300, 85 + math.floor((slot - 1) / 3) * 165
             box(i == focus and accent or card, x, y, 290, 154)
@@ -134,17 +173,31 @@ hook.add("drawhud", "shk_menu", function()
             hit(x, y, 290, 154, function() focus = i end)
         end
     end
-    local pages = math.ceil(#profiles / perPage)
+    local pages = math.max(1, math.ceil(#visible / perPage))
     button(24, 425, 94, "< Anterior", function() changePage(page - 1) end)
     label(bodyFont, white, 135, 434, page .. " / " .. pages)
     button(210, 425, 94, "Siguiente >", function() changePage(page + 1) end)
-    button(326, 425, 140, "Aplicar perfil", function() send(1, focus) end)
+    button(326, 425, 140, "Aplicar perfil", function() if focus then send(1, focus) end end)
+    if focus and profiles[focus] then
+        local p = profiles[focus]
+        if not statsCache[focus] then
+            statsCache[focus] = balance.resolve(p.class, p.name, motion[p.class])
+        end
+        local s = statsCache[focus]
+        box(card, 510, 425, 406, 70)
+        label(smallFont, muted, 522, 432, "Vista previa")
+        label(bodyFont, white, 522, 450, "Vida " .. s.health .. "   Caminar " .. s.walk .. "   Correr " .. s.run)
+        label(smallFont, accent, 522, 472, "Salto " .. s.jump .. (s.flight and "  ·  Vuelo" or ""))
+    else
+        label(smallFont, muted, 510, 434, "Sin resultados")
+    end
     label(smallFont, muted, 24, 481, "Acciones sobre el perfil aplicado")
     button(24, 505, 130, "Crear NPC", function() send(2) end)
     button(166, 505, 130, "Controlar", function() send(3) end)
     button(308, 505, 130, "Soltar", function() send(4) end)
     button(450, 505, 130, "Retirar", function() send(5) end)
-    label(smallFont, muted, 24, 558, "Abrir o cerrar desde el chat con /shk menu")
+    button(592, 505, 130, "Reintentar", function() send(6) end)
+    label(smallFont, muted, 24, 558, notice ~= "" and notice or "Abrir o cerrar desde el chat con /shk menu")
     local down = input.isMouseDown(MOUSE.LEFT or MOUSE.MOUSE_LEFT or 107)
     if down and not mouseWasDown then
         for _, h in ipairs(hits) do

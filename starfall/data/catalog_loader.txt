@@ -1,0 +1,96 @@
+-- Validate a compact remote catalog over several ticks before replacing the fallback.
+local revision = require("data/catalog_revision.txt")
+local function start(base, bundled, permittedUrl, apply, status)
+    local pending, nextStep = nil, 0
+    local sections = {"zips", "pcfs", "models", "particles", "materials"}
+    local function safePath(s, prefix, suffix)
+        return type(s) == "string" and #s <= 260 and s:sub(1, #prefix) == prefix
+            and not s:find("..", 1, true) and not s:find("[%c]")
+            and (not suffix or s:lower():sub(-#suffix) == suffix)
+    end
+    local function checkRow(section, key, value, catalog)
+        assert(type(key) == "string" and #key <= 300, "clave inválida")
+        if section == "zips" then
+            assert(type(value) == "table" and permittedUrl(value.url)
+                and value.url:match("([^/]+)$") == key
+                and type(value.cacheId) == "string" and value.cacheId:match("^%d+$")
+                and type(value.sha256) == "string" and #value.sha256 == 64
+                and value.sha256:match("^%x+$"), "ZIP inválido")
+        elseif section == "pcfs" then
+            assert(bundled.pcfs[key] == value, "recetas incompatibles")
+        elseif section == "models" then
+            assert(type(value) == "table" and #value <= 64, "lista de modelos inválida")
+            for _, row in ipairs(value) do
+                assert(type(row) == "table" and catalog.zips[row.zip]
+                    and safePath(row.path, "models/pac3_cache/", ".mdl")
+                    and row.path:match("^models/pac3_cache/(%d+)/") == catalog.zips[row.zip].cacheId,
+                    "modelo inválido")
+            end
+        elseif section == "particles" then
+            assert(type(value) == "table" and #value <= 64, "lista de partículas inválida")
+            for _, row in ipairs(value) do
+                assert(type(row) == "table" and catalog.pcfs[row.pcf]
+                    and type(row.id) == "string" and type(row.zips) == "table"
+                    and type(row.modelZips) == "table", "partícula inválida")
+                assert(#row.zips <= 64 and #row.modelZips <= 64, "demasiados ZIP")
+                for _, zip in ipairs(row.zips) do assert(catalog.zips[zip], "ZIP ausente") end
+                for _, zip in ipairs(row.modelZips) do assert(catalog.zips[zip], "ZIP ausente") end
+            end
+        else
+            assert(type(value) == "table" and catalog.zips[value.zip]
+                and safePath(value.path, "pac3_cache/")
+                and value.path:match("^pac3_cache/(%d+)/") == catalog.zips[value.zip].cacheId,
+                "material inválido")
+        end
+    end
+    hook.add("Think", "shk_catalog_validation", function()
+        if not pending or timer.curtime() < nextStep then return end
+        nextStep = timer.curtime() + 0.1
+        local ok, err = pcall(function()
+            for _ = 1, 32 do
+                local section = sections[pending.section]
+                if not section then
+                    local catalog = pending.catalog
+                    for key in pairs(bundled.pcfs) do
+                        assert(catalog.pcfs[key] == bundled.pcfs[key], "faltan recetas")
+                    end
+                    apply(catalog)
+                    pending = nil
+                    status("Catálogo remoto validado")
+                    return
+                end
+                local key, value = next(pending.catalog[section], pending.key)
+                if key == nil then
+                    pending.section, pending.key = pending.section + 1, nil
+                else
+                    checkRow(section, key, value, pending.catalog)
+                    pending.key = key
+                end
+            end
+        end)
+        if not ok then pending = nil status("Catálogo rechazado: " .. tostring(err)) end
+    end)
+    local ok, err = pcall(function()
+        http.get(base .. "starfall/catalog.json", function(body, _, _, code)
+            if code ~= 200 or type(body) ~= "string" or #body > 800000 then
+                status("Catálogo remoto no disponible; se usan los datos incluidos")
+                return
+            end
+            local decoded, catalog = pcall(json.decode, body, true)
+            if not decoded or type(catalog) ~= "table" or catalog.format ~= "shkibidi_starfall_catalog"
+                or catalog.version ~= 1 or catalog.revision ~= revision then
+                status("Catálogo incompatible; se usan los datos incluidos")
+                return
+            end
+            for _, section in ipairs(sections) do
+                if type(catalog[section]) ~= "table" or next(catalog[section]) == nil then
+                    status("Catálogo incompleto; se usan los datos incluidos")
+                    return
+                end
+            end
+            pending, nextStep = {catalog=catalog, section=1}, 0
+        end, function() status("Sin acceso al catálogo remoto; se usan los datos incluidos") end)
+    end)
+    if not ok then status("HTTP no disponible: " .. tostring(err)) end
+end
+return {start=start}

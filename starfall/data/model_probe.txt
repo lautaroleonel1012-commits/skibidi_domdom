@@ -1,0 +1,22 @@
+-- The owner checks the actual client cache after PAC3 receives a ZIP URL.
+local pending, nextCheck = nil, 0
+net.receive("model_probe", function()
+    local token, path = net.readUInt(32), net.readString()
+    if #path > 260 or not path:match("^models/") or not path:lower():match("%.mdl$") then return end
+    pending = {token=token, path=path, deadline=timer.curtime() + 43}
+    nextCheck = 0
+end)
+hook.add("Think", "shk_model_probe", function()
+    if not pending then return end
+    local now = timer.curtime()
+    if now >= pending.deadline then pending = nil return end
+    if now < nextCheck then return end
+    nextCheck = now + 0.5
+    local ok, exists = pcall(game.modelExists, pending.path)
+    if ok and exists then
+        net.start("model_probe_result")
+        net.writeUInt(pending.token, 32)
+        net.send()
+        pending = nil
+    end
+end)
