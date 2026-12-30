@@ -5,7 +5,7 @@ El chip incluye 124 perfiles, un selector visual y una simulación básica. PAC3
 ## Preparación
 
 1. Instalá StarfallEx, Wiremod y PAC3. El servidor debe permitir las funciones de Starfall utilizadas, las solicitudes HTTP y las descargas de PAC3. Para las imágenes del menú, también debe permitir `raw.githubusercontent.com` en la lista de dominios de imágenes de Starfall.
-2. Abrí `main.txt` como chip compartido y conservá la carpeta `data` junto al archivo.
+2. Copiá la carpeta completa `starfall` a `garrysmod/data/starfall/skibidi` (el resultado debe ser `skibidi/main.txt` y `skibidi/data/*.txt`). Abrí `skibidi/main.txt` desde el editor de Starfall y subilo al procesador. No pegues solo el contenido de `main.txt` en un chip vacío. Si ya tenías un chip o dupe anterior, volvé a subir el archivo principal para incluir los archivos actualizados.
 3. En el editor de PAC3 creá un grupo con una pieza **Model**. Podés usar inicialmente `models/props_c17/FurnitureFridge001a.mdl`. La pieza debe permanecer activa para recibir las URL.
 4. Seleccioná esa pieza Model y usá **Tools → copy global id**. Pegá el valor copiado entre las comillas de `LoaderId` en `bridge_e2.txt`. Guardá y compartí el outfit con el mismo propietario que los chips.
 5. Pegá `bridge_e2.txt` en un chip Expression 2. Conectá las salidas de Starfall a las entradas homónimas **Owner, LoadUrl, ModelPath, Stage y Serial**. El puente solo cambia el campo Model cuando recibe una URL de descarga. ModelPath se conserva para compatibilidad con las conexiones.
@@ -39,6 +39,7 @@ Para modelos remotos, el servidor usa un cuerpo de apoyo para el NextBot y los c
 - `audit.json` registra la extracción de perfiles.
 - `tools/prepare_starfall.js` regenera perfiles y recetas desde el addon.
 - `tools/validate_catalog.js` revisa el catálogo y la revisión de recetas. Ejecutá `node tools/validate_catalog.js ..` desde `starfall` para verificar también el SHA-256 de los ZIP del repositorio.
+- `tools/update_includes.js` actualiza las declaraciones explícitas de archivos del chip. Si agregás o quitás scripts de `data`, ejecutá `node tools/update_includes.js` desde `starfall`. Usá `node tools/update_includes.js . --check` para comprobarlas sin modificar el archivo.
 
 La IA y los efectos son aproximaciones. Las habilidades personalizadas y las transformaciones complejas de DrGBase siguen pendientes de adaptación. Los efectos se reconstruyen con sprites a partir de algunos valores KV2. Los perfiles con recursos ausentes conservan esas limitaciones.
 
