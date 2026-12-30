@@ -1,8 +1,8 @@
 -- Client HUD for the owner. Images are loaded only for the visible page.
-local profiles = require("data/profiles.txt")
-local images = require("data/menu_images.txt")
-local balance = require("data/balance.txt")
-local motion = require("data/motion_speeds.txt")
+local profiles = require("profiles.txt")
+local images = require("menu_images.txt")
+local balance = require("balance.txt")
+local motion = require("motion_speeds.txt")
 local statsCache = {}
 local base = "https://raw.githubusercontent.com/lautaroleonel1012-commits/skibidi_domdom/main/materials/entities/"
 local page, focus, applied = 1, 1, 1

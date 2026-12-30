@@ -40,6 +40,7 @@ Para modelos remotos, el servidor usa un cuerpo de apoyo para el NextBot y los c
 - `tools/prepare_starfall.js` regenera perfiles y recetas desde el addon.
 - `tools/validate_catalog.js` revisa el catálogo y la revisión de recetas. Ejecutá `node tools/validate_catalog.js ..` desde `starfall` para verificar también el SHA-256 de los ZIP del repositorio.
 - `tools/update_includes.js` actualiza las declaraciones explícitas de archivos del chip. Si agregás o quitás scripts de `data`, ejecutá `node tools/update_includes.js` desde `starfall`. Usá `node tools/update_includes.js . --check` para comprobarlas sin modificar el archivo.
+- `tools/check_includes.js` comprueba las rutas de `require` con el chip ubicado en `skibidi/`, siguiendo la resolución relativa de Starfall. Ejecutá `node tools/check_includes.js` desde `starfall`. Dentro de `data`, usá nombres como `require("profiles.txt")` para cargar archivos vecinos.
 
 La IA y los efectos son aproximaciones. Las habilidades personalizadas y las transformaciones complejas de DrGBase siguen pendientes de adaptación. Los efectos se reconstruyen con sprites a partir de algunos valores KV2. Los perfiles con recursos ausentes conservan esas limitaciones.
 

@@ -1,5 +1,5 @@
 -- Validate a compact remote catalog over several ticks before replacing the fallback.
-local revision = require("data/catalog_revision.txt")
+local revision = require("catalog_revision.txt")
 local function start(base, bundled, permittedUrl, apply, status)
     local pending, nextStep = nil, 0
     local sections = {"zips", "pcfs", "models", "particles", "materials"}
