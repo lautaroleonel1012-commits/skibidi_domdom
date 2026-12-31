@@ -1,0 +1,3475 @@
+{
+  "note": "Los hooks originales se enumeran para revisión. No implica que estén portados.",
+  "classes": {
+    "npc_drg_ pochitay": {
+      "hidden": true,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 0,
+      "animationHints": 14,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_antlion": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "pulse"
+      ],
+      "explicit": [
+        true,
+        true,
+        false
+      ],
+      "mappedSounds": 0,
+      "animationHints": 1,
+      "originalHooks": [
+        "CustomInitialize",
+        "OnRangeAttack",
+        "OnMeleeAttack",
+        "OnReachedPatrol",
+        "OnIdle",
+        "OnLeaveGround",
+        "OnLandOnGround",
+        "OnRemove",
+        "OnAnimEvent"
+      ]
+    },
+    "npc_drg_camera_woman_skibidi": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "pulse"
+      ],
+      "explicit": [
+        true,
+        true,
+        false
+      ],
+      "mappedSounds": 0,
+      "animationHints": 8,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnLastEnemy",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_cameraman_apc": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "pulse"
+      ],
+      "explicit": [
+        true,
+        true,
+        false
+      ],
+      "mappedSounds": 1,
+      "animationHints": 2,
+      "originalHooks": [
+        "OnTakeDamage",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_cameraman_cameraman": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 0,
+      "animationHints": 14,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_cameraman_cameraman_crookback": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 0,
+      "animationHints": 7,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_cameraman_cameraman_crookback_rpg": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 0,
+      "animationHints": 7,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "OnLeaveGround",
+        "OnLandOnGround",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_cameraman_headphones": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 0,
+      "animationHints": 14,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_cameraman_mechaboss": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 12,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_cameraman_mechaboss_upgr": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 11,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_cameraman_mechaboss_upgr_v2": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 13,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLeaveGround",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_cameraman_speaker_spider": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 10,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_cameraman_tripod": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "ranged"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 5,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_cameramanoriginal_skibiditoilet": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 0,
+      "animationHints": 14,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_cameramanscientist": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 0,
+      "animationHints": 14,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_cameraplungersman": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 0,
+      "animationHints": 14,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_cameraplungersman_upgrade": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 0,
+      "animationHints": 14,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_dark_boombox_man": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 0,
+      "animationHints": 14,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_defensive_toilet": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 10,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_gman_skibidi_upg2.0": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 3,
+      "animationHints": 7,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_headcrab": {
+      "hidden": true,
+      "modes": [
+        "melee",
+        "ranged",
+        "pulse"
+      ],
+      "explicit": [
+        true,
+        true,
+        false
+      ],
+      "mappedSounds": 0,
+      "animationHints": 0,
+      "originalHooks": [
+        "CustomInitialize",
+        "CustomThink",
+        "OnRangeAttack",
+        "OnContact",
+        "OnReachedPatrol",
+        "OnIdle",
+        "OnTakeDamage",
+        "OnNewEnemy"
+      ]
+    },
+    "npc_drg_heli_rocket_toilet": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 8,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_jetpack_laser_toilet": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "pulse"
+      ],
+      "explicit": [
+        true,
+        true,
+        false
+      ],
+      "mappedSounds": 2,
+      "animationHints": 0,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skbt_astodetainer": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 3,
+      "animationHints": 6,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "OnSpawn",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skbt_cameraman_charged": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 5,
+      "animationHints": 12,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skbt_darkspeakerman": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 5,
+      "animationHints": 11,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skbt_djy_upgr": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 8,
+      "animationHints": 11,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skbt_gman_shield": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "pulse"
+      ],
+      "explicit": [
+        true,
+        true,
+        false
+      ],
+      "mappedSounds": 3,
+      "animationHints": 0,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skbt_jacksontoilet": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 5,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skbt_juggernautastrov2": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 4,
+      "animationHints": 5,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "OnSpawn",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skbt_laser_09": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 9,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skbt_scientist_upgr_small": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 0,
+      "animationHints": 10,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skbt_scientist_upgr_small_mech": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 2,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skbt_scimech_lasers": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 4,
+      "animationHints": 9,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "OnSpawn",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skbt_tvtitan_upgr": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 12,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skib_glitch_cameramanplungersman": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 4,
+      "animationHints": 8,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skib_glitch_cameramanplungersman_calm": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 4,
+      "animationHints": 8,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibidi_acidbarrel": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 3,
+      "animationHints": 8,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "OnSpawn",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibidi_bombtank": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 6,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "OnSpawn",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibidi_buzzsawgod": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "pulse"
+      ],
+      "explicit": [
+        true,
+        true,
+        false
+      ],
+      "mappedSounds": 1,
+      "animationHints": 4,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "OnSpawn",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibidi_dj": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 6,
+      "animationHints": 23,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibidi_gman_mk2": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 3,
+      "animationHints": 7,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibidi_gman_mk3": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 3,
+      "animationHints": 7,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibidi_gman_upgr": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 7,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibidi_gman_upgr_broken": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 7,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibidi_gman_upgr_mk4": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 7,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibidi_mafiaspider": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "pulse"
+      ],
+      "explicit": [
+        true,
+        true,
+        false
+      ],
+      "mappedSounds": 5,
+      "animationHints": 4,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "OnSpawn",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibidi_scientist_supgr": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 7,
+      "animationHints": 9,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "OnSpawn",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibidi_scientist_upgr": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 4,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "OnSpawn",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibidi_tri_acid_heli": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 3,
+      "animationHints": 8,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "OnSpawn",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibidi_tv_woman": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 0,
+      "animationHints": 10,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "OnSpawn",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibidi_tvman": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 10,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "OnSpawn",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibidi_tvman_knife": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 10,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "OnSpawn",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibidi_tvman_large": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 10,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "OnSpawn",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibidibathtub_upgade": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 10,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibidit_oven": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "pulse"
+      ],
+      "explicit": [
+        true,
+        true,
+        false
+      ],
+      "mappedSounds": 2,
+      "animationHints": 0,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "OnSpawn",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 9,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_3head": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 9,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_andrew": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 9,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_arcticheli": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 3,
+      "animationHints": 9,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_astro_v1": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 3,
+      "animationHints": 11,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "OnSpawn",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_bomber": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 11,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_bomber_big": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 11,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_bonesaw": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 9,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_boney": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 3,
+      "animationHints": 11,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_boombox_bike": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 0,
+      "animationHints": 8,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_bulldozer": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 11,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_bulldozer_mod": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 11,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_butcher": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 6,
+      "animationHints": 8,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_cameragunnerrrg": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 11,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_cameraman_crookback_ranged": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 19,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "OnLastEnemy",
+        "OnAvoidAfraidOf",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_cameraman_ranged": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 15,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "OnLastEnemy",
+        "OnAvoidAfraidOf",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_chicken": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 5,
+      "animationHints": 8,
+      "originalHooks": [
+        "OnTakeDamage",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_claw": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 4,
+      "animationHints": 11,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_clawboss": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 11,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_cop": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 9,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "OnDeath",
+        "OnSpawn",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_crazybald": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 9,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_erectus": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 11,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_female": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 9,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_firebreather": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 3,
+      "animationHints": 11,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_flashlightcritical": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 12,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_flyingparasite": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 3,
+      "animationHints": 12,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_flyingsaw": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 7,
+      "animationHints": 7,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_giantgman": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 10,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_glitchy": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 5,
+      "animationHints": 10,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_gman": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 10,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_heli": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 7,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_hydra": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 14,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_mafia": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 9,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "OnDeath",
+        "OnSpawn",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_multiskin": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 9,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "OnDeath",
+        "OnSpawn",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_over": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 9,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_parasite": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 12,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_parasitev2": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 0,
+      "animationHints": 12,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_rocket": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 3,
+      "animationHints": 10,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_rocketsunglasses": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 10,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_saint": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 11,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "OnSpawn",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_scientist": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 9,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_silent": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 3,
+      "animationHints": 11,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_speakerman": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 0,
+      "animationHints": 14,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_speakerman_ranged": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 15,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "OnLastEnemy",
+        "OnAvoidAfraidOf",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_staticface": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 9,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_sunglasses": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 9,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "OnDeath",
+        "OnSpawn",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_swordsman": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 11,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_tactic": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 11,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_terrorist_bomber": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 9,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_terrorist_giant": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 7,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_terrorist_phoenix": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 5,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_timetravel": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 11,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_trappropeller": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 11,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_skibiditoilet_tripod": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "ranged"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 5,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_speaker_heli": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 4,
+      "animationHints": 7,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_speakerman": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 7,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_speakerman_mechaboss": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 12,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_speakermantitan_upgr": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 14,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_speakermantitan_upgr_corrupted": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 1,
+      "animationHints": 14,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_testhuman": {
+      "hidden": true,
+      "modes": [
+        "melee",
+        "sweep",
+        "pulse"
+      ],
+      "explicit": [
+        false,
+        false,
+        false
+      ],
+      "mappedSounds": 0,
+      "animationHints": 0,
+      "originalHooks": [
+        "CustomInitialize"
+      ]
+    },
+    "npc_drg_testnextbot": {
+      "hidden": true,
+      "modes": [
+        "melee",
+        "ranged",
+        "pulse"
+      ],
+      "explicit": [
+        true,
+        true,
+        false
+      ],
+      "mappedSounds": 0,
+      "animationHints": 2,
+      "originalHooks": [
+        "CustomInitialize",
+        "OnRangeAttack",
+        "OnReachedPatrol",
+        "OnTakeDamage",
+        "OnDeath",
+        "OnClimbing",
+        "OnStopClimbing",
+        "OnRemove"
+      ]
+    },
+    "npc_drg_testsprite": {
+      "hidden": true,
+      "modes": [
+        "ranged",
+        "ranged",
+        "pulse"
+      ],
+      "explicit": [
+        false,
+        true,
+        false
+      ],
+      "mappedSounds": 0,
+      "animationHints": 0,
+      "originalHooks": [
+        "CustomInitialize",
+        "OnRangeAttack",
+        "OnReachedPatrol",
+        "OnIdle",
+        "OnLandOnGround"
+      ]
+    },
+    "npc_drg_toiletcamera_spy": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 8,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_tvman_mechaboss": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 9,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_tvman_mechaboss_mk2": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 4,
+      "animationHints": 9,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_tvman_mechaboss_v2": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 9,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_tvman_mechaboss_v2_speaker": {
+      "hidden": false,
+      "modes": [
+        "melee",
+        "ranged",
+        "special"
+      ],
+      "explicit": [
+        true,
+        true,
+        true
+      ],
+      "mappedSounds": 2,
+      "animationHints": 9,
+      "originalHooks": [
+        "OnTakeDamage",
+        "OnContact",
+        "OnLandOnGround",
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnRangeAttack",
+        "OnDeath",
+        "CustomOnDeathOrRemove",
+        "OnRemove",
+        "CustomThink",
+        "HandleAnimEvent"
+      ]
+    },
+    "npc_drg_zombie": {
+      "hidden": true,
+      "modes": [
+        "melee",
+        "sweep",
+        "pulse"
+      ],
+      "explicit": [
+        true,
+        false,
+        false
+      ],
+      "mappedSounds": 0,
+      "animationHints": 0,
+      "originalHooks": [
+        "CustomInitialize",
+        "OnMeleeAttack",
+        "OnReachedPatrol",
+        "OnIdle",
+        "OnDeath",
+        "OnNewEnemy",
+        "OnAnimEvent"
+      ]
+    }
+  }
+}

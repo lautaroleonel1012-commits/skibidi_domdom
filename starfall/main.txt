@@ -5,6 +5,7 @@
 --@include data/behaviors.txt
 --@include data/catalog_loader.txt
 --@include data/catalog_revision.txt
+--@include data/combat.txt
 --@include data/menu.txt
 --@include data/menu_images.txt
 --@include data/model_probe.txt
@@ -87,6 +88,7 @@ if SERVER then
     local profiles = require("data/profiles.txt")
     local resources = require("data/resources.txt")
     local behaviors = require("data/behaviors.txt")
+    local combat = require("data/combat.txt")
     local balance = require("data/balance.txt")
     local motion = require("data/motion_speeds.txt")
     for _, p in ipairs(profiles) do
@@ -111,7 +113,8 @@ if SERVER then
     local target, effectCursor, pendingAttack = nil, 1, nil
     local removeBot
     local sendVisual
-    local playerVisual, playerAppearance = nil, nil
+    local playerVisual, playerAppearance, controlVitals = nil, nil, nil
+    local nextCue, nextIdle, nextStep = 0, 0, 0
     local modelIndex, particleIndex, zipIndex, materialIndex =
         resources.models, resources.particles, resources.zips, resources.materials
     local base = "https://raw.githubusercontent.com/lautaroleonel1012-commits/skibidi_domdom/main/"
@@ -142,6 +145,55 @@ if SERVER then
         wire.ports.Stage = stage
         serial = serial + 1
         wire.ports.Serial = serial
+    end
+    local function cue(profile, event, actor)
+        local row = profile and combat[profile.class]
+        local choices = row and row.sounds[event]
+        if row and (not choices or #choices == 0) and event == "special" then
+            choices = row.sounds.secondary or row.sounds.primary
+        end
+        local now = timer.curtime()
+        if not choices or #choices == 0 or not actor or not actor:isValid() or now < nextCue then return end
+        nextCue = now + 0.15
+        net.start("npc_sound")
+        net.writeString(choices[math.random(1, #choices)])
+        net.writeEntity(actor)
+        net.writeVector(actor:getPos())
+        net.send()
+    end
+    local function restoreControlStats()
+        local saved = controlVitals
+        controlVitals = nil
+        if not saved or not valid(owner()) then return end
+        local ply = owner()
+        local alive = ply:isAlive()
+        local remaining = alive and math.max(0, ply:getHealth()) or 0
+        pcall(function() ply:setMaxHealth(saved.max) end)
+        if alive then
+            local hp = math.min(saved.hp, math.max(1, math.floor(saved.hp * remaining / math.max(1, saved.applied))))
+            pcall(function() ply:setHealth(hp) end)
+        end
+    end
+    local function applyControlStats(profile)
+        local ply = owner()
+        if not valid(ply) or not ply:isAlive() then return end
+        local saved = controlVitals
+        local ratio = saved and math.min(1, ply:getHealth() / math.max(1, saved.applied)) or 1
+        if not saved then
+            saved = {hp=ply:getHealth(), max=ply:getMaxHealth(), applied=profile.health}
+            controlVitals = saved
+        end
+        local ok, err = pcall(function()
+            ply:setMaxHealth(profile.health)
+            ply:setHealth(math.max(1, math.floor(profile.health * ratio)))
+        end)
+        if ok then
+            saved.applied = profile.health
+            saved.lastHp = ply:getHealth()
+        else
+            restoreControlStats()
+            status("No se pudo aplicar la vida del perfil: " .. tostring(err))
+        end
     end
     local function restorePlayer()
         playerVisual = nil
@@ -206,12 +258,20 @@ if SERVER then
     local function selectProfile(i)
         i = math.floor(i or 0)
         if not profiles[i] then status("Índice de NPC inválido") return end
+        if possessed and not modelRecord(profiles[i]) then
+            status("Este perfil no tiene un modelo disponible para controlar")
+            return
+        end
         selected, effectCursor = i, 1
-        pendingAttack = nil
+        pendingAttack, nextAttack = nil, 0
         if playerVisual or playerAppearance then restorePlayer() end
         if bot or vitals then removeBot() end
         queue, active = {}, nil
         local p = profiles[i]
+        if possessed then
+            flightOn = p.stats.flight == true
+            applyControlStats(p)
+        end
         if not p.stats.flight then flightOn = false end
         local r = modelRecord(p)
         if r and r.localModel then
@@ -301,7 +361,9 @@ if SERVER then
             body:addInjuredCallback("shk_hp", function(damage)
                 if vitals ~= state or state.replacing then return end
                 recordDamage(state, damage)
+                if damage > 0 then cue(profile, "hurt", body) end
                 if state.hp <= 0 then
+                    cue(profile, "death", body)
                     timer.simple(0, function()
                         if vitals == state then removeBot() status("NPC derrotado") end
                     end)
@@ -353,13 +415,26 @@ if SERVER then
         end
         bot, botProfile = result, profile
         sendVisual()
+        cue(profile, "spawn", bot)
         status("NPC creado con IA básica")
+    end
+    local function hostile(e, manual)
+        if not valid(e) or e == owner() or not e:isAlive() then return false end
+        if e:isPlayer() then return manual == true end
+        if not (e:isNPC() or e:isNextBot()) then return false end
+        local ours = combat[(possessed and profiles[selected] or botProfile or {}).class]
+        local theirs = combat[e:getClass()]
+        if ours and theirs then
+            for _, a in ipairs(ours.factions) do
+                for _, b in ipairs(theirs.factions) do if a == b then return false end end
+            end
+        end
+        return true
     end
     local function findTarget(pos, radius, actor)
         local best, distance = nil, radius
         for _, e in ipairs(find.inSphere(pos, radius)) do
-            if valid(e) and e ~= owner() and e ~= actor and (e:isNPC() or e:isNextBot())
-                and e:isAlive() then
+            if e ~= actor and hostile(e, false) then
                 local d = pos:getDistance(e:getPos())
                 if d < distance then best, distance = e, d end
             end
@@ -375,17 +450,23 @@ if SERVER then
         if not valid(actor) then return end
         local behavior = behaviors[p.class] or {}
         local action = behavior[kind] or {}
+        local row = combat[p.class] or {}
+        local mode = action.mode or (row.modes and row.modes[kind]) or "melee"
         local cooldown = clamp(tonumber(action.cooldown) or (kind == 1 and 1.1 or kind == 2 and 2.5 or 4), 0.2, 60)
         local windup = clamp(tonumber(action.windup) or (kind == 1 and 0.35 or kind == 2 and 0.6 or 0.8), 0, 10)
         nextAttack = now + cooldown
-        pendingAttack = {kind=kind, actor=actor, profile=p, player=possessed,
+        pendingAttack = {kind=kind, mode=mode, actor=actor, profile=p, player=possessed,
             action=action, behavior=behavior, impact=now + windup}
+        cue(p, kind == 1 and "primary" or kind == 2 and "secondary" or "special", actor)
         if behavior.onStart then pcall(behavior.onStart, {actor=actor, profile=p, kind=kind}) end
-        if not possessed then
+        do
             local key = kind == 1 and "IN_ATTACK" or kind == 2 and "IN_ATTACK2" or "IN_RELOAD"
-            local choices = p.animations and p.animations[key]
+            local event = kind == 1 and "primary" or kind == 2 and "secondary" or "special"
+            local choices = (row.animations or {})[event]
+            if not choices or #choices == 0 then choices = p.animations and p.animations[key] end
             local animation = action.animation or (choices and choices[1] and choices[math.random(1, #choices)])
             if animation then
+                if not possessed and valid(bot) then pcall(function() bot:playSequence(animation) end) end
                 net.start("anim")
                 net.writeString(animation)
                 net.send()
@@ -396,17 +477,33 @@ if SERVER then
         local kind, actor, p = a.kind, a.actor, a.profile
         if not valid(actor) or a.player ~= possessed then return end
         local pos = actor:getPos()
-        local range = clamp(tonumber(a.action.range) or (kind == 1 and p.melee or p.range), 20, 1500)
+        local area = a.mode == "pulse" or a.mode == "sweep" or a.mode == "special"
+        local ranged = a.mode == "ranged"
+        local range = clamp(tonumber(a.action.range) or (ranged and p.range or p.melee), 20, 1500)
         local victim
-        if possessed then
+        if area then
+            local count = 0
+            local radius = clamp(range * (kind == 3 and 2 or 1.3), 40, 240)
+            for _, e in ipairs(find.inSphere(pos, radius)) do
+                if e ~= actor and hostile(e, possessed) then
+                    local sight = trace.line(pos + Vector(0, 0, 45), e:getPos() + Vector(0, 0, 35), actor)
+                    if sight.Entity == e or not sight.Hit then
+                        local damage = clamp(tonumber(a.action.damage) or (kind == 3 and 20 or 12), 0, 10000)
+                        pcall(function() e:applyDamage(damage, actor, actor) end)
+                        victim, count = victim or e, count + 1
+                        if count >= 5 then break end
+                    end
+                end
+            end
+        elseif possessed then
             local hit = trace.line(owner():getShootPos(), owner():getShootPos() + owner():getAimVector() * range, owner())
             victim = hit.Entity
-            if not valid(victim) or victim == owner() or not (victim:isNPC() or victim:isNextBot()) then victim = nil end
+            if not hostile(victim, true) then victim = nil end
         else
             victim = findTarget(pos, range, actor)
             if victim then pcall(function() bot:faceTowards(victim:getPos()) end) end
         end
-        if victim and valid(victim) then
+        if not area and victim and valid(victim) then
             local damage = clamp(tonumber(a.action.damage) or (kind == 1 and 25 or kind == 2 and 18 or 35), 0, 10000)
             local sight = trace.line(pos + Vector(0, 0, 45), victim:getPos() + Vector(0, 0, 35), actor)
             if sight.Entity == victim or not sight.Hit then
@@ -474,6 +571,28 @@ if SERVER then
         local correction = vertical - ply:getVelocity().z + gravity * dt
         ply:setVelocity(Vector(0, 0, correction))
     end
+    local function moveControlledPlayer(stats, dt)
+        local ply = owner()
+        if not valid(ply) or not ply:isAlive() then return end
+        local vel = ply:getVelocity()
+        local speed = vel:getLength2D()
+        local moving = ply:keyDown(IN_KEY.FORWARD or 8) or ply:keyDown(IN_KEY.BACK or 16)
+            or ply:keyDown(IN_KEY.MOVELEFT or 512) or ply:keyDown(IN_KEY.MOVERIGHT or 1024)
+        local limit = flightOn and stats.flightSpeed or
+            (ply:keyDown(IN_KEY.SPEED or 131072) and stats.run or stats.walk)
+        if speed > 1 then
+            local desired = math.max(0, limit)
+            local change = clamp(desired - speed, -1600 * dt, moving and 900 * dt or 0)
+            if math.abs(change) > 0.1 then
+                ply:setVelocity(Vector(vel.x / speed * change, vel.y / speed * change, 0))
+            end
+        end
+        if not flightOn and ply:keyPressed(IN_KEY.JUMP) and vel.z > 0 then
+            local gravity = math.max(1, -physenv.getGravity().z)
+            local jumpSpeed = math.sqrt(2 * gravity * math.max(0, stats.jump))
+            if vel.z > jumpSpeed then ply:setVelocity(Vector(0, 0, jumpSpeed - vel.z)) end
+        end
+    end
     local function retryResources()
         local p = profiles[selected]
         local r = modelRecord(p)
@@ -490,19 +609,27 @@ if SERVER then
     local function command(c)
         if c == 1 then spawnBot()
         elseif c == 2 then
+            if not modelRecord(profiles[selected]) then
+                status("Este perfil no tiene un modelo disponible para controlar")
+                return
+            end
             removeBot()
             possessed = true
+            flightOn = profiles[selected].stats.flight == true
             selectProfile(selected)
+            cue(profiles[selected], "spawn", owner())
             status("Control activo. Ataque 1, ataque 2 y recarga.")
         elseif c == 3 then
             possessed, flightOn, queue, active, pendingAttack = false, false, {}, nil, nil
             restorePlayer()
+            restoreControlStats()
             sendVisual()
             status("Control desactivado")
         elseif c == 4 then
             local wasPossessed = possessed
             possessed, flightOn, queue, active, pendingAttack = false, false, {}, nil, nil
             if wasPossessed then restorePlayer() end
+            if wasPossessed then restoreControlStats() end
             removeBot()
             status("NPC retirado")
         elseif c >= 5 and c <= 7 then attack(c - 4)
@@ -551,7 +678,8 @@ if SERVER then
         if now < nextMenuAction then return end
         nextMenuAction = now + 0.2
         if action == 0 then setMenu(false)
-        elseif action == 1 and profiles[index] then selectProfile(index) menuState(ply)
+        elseif action == 1 and profiles[index] and not (combat[profiles[index].class] or {}).hidden then
+            selectProfile(index) menuState(ply)
         elseif action >= 2 and action <= 5 then command(action - 1)
         elseif action == 6 then command(8) end
     end)
@@ -571,7 +699,7 @@ if SERVER then
         end)
         if not ok then
             restorePlayer()
-            sendVisual()
+            command(3)
             status("No se pudo ocultar el modelo del jugador: " .. tostring(err))
         end
     end)
@@ -593,7 +721,9 @@ if SERVER then
         local page = msg:match("^/shk list%s*(%d*)$")
         if page then
             local first = (clamp(tonumber(page) or 1, 1, math.ceil(#profiles / 8)) - 1) * 8 + 1
-            for i = first, math.min(first + 7, #profiles) do print(i .. " " .. profiles[i].name) end
+            for i = first, math.min(first + 7, #profiles) do
+                if not (combat[profiles[i].class] or {}).hidden then print(i .. " " .. profiles[i].name) end
+            end
             return ""
         end
         local cmds = {spawn=1, possess=2, release=3, remove=4, primary=5, secondary=6,
@@ -608,16 +738,19 @@ if SERVER then
         if menuOpen then pcall(enableHud, owner(), false) end
         flightOn, possessed, vitals = false, false, nil
         restorePlayer()
+        restoreControlStats()
         if valid(bot) then pcall(function() bot:remove() end) end
     end)
     hook.add("Think", "shk_simulation", function()
         local now = timer.curtime()
-        if possessed and (not valid(owner()) or not owner():isAlive()) then command(3) end
+        if possessed and (not valid(owner()) or not owner():isAlive()) then
+            if valid(owner()) then cue(profiles[selected], "death", owner()) end
+            command(3)
+        end
         if possessed and not menuOpen then
-            local p = profiles[selected]
-            if p.binds.IN_ATTACK and owner():keyPressed(IN_KEY.ATTACK) then attack(1)
-            elseif p.binds.IN_ATTACK2 and owner():keyPressed(IN_KEY.ATTACK2) then attack(2)
-            elseif p.binds.IN_RELOAD and owner():keyPressed(IN_KEY.RELOAD) then attack(3) end
+            if owner():keyPressed(IN_KEY.ATTACK) then attack(1)
+            elseif owner():keyPressed(IN_KEY.ATTACK2) then attack(2)
+            elseif owner():keyPressed(IN_KEY.RELOAD) then attack(3) end
         end
         if now < nextThink then return end
         nextThink = now + 0.1
@@ -638,6 +771,7 @@ if SERVER then
         elseif active and now >= active.deadline then
             if active.probePath then
                 status("No se confirmó el modelo en tu cliente. Usá /shk retry.")
+                if possessed and active.model then command(3) end
             else
                 -- PAC3 does not report completion for material-only ZIPs.
                 sent[active.url] = true
@@ -669,6 +803,30 @@ if SERVER then
                 status("Vuelo del jugador desactivado: " .. tostring(err))
             end
         end
+        if possessed then
+            if controlVitals then
+                local hp = owner():getHealth()
+                if controlVitals.lastHp and hp < controlVitals.lastHp then cue(profiles[selected], "hurt", owner()) end
+                controlVitals.lastHp = hp
+            end
+            local ok, err = pcall(moveControlledPlayer, profiles[selected].stats, 0.1)
+            if not ok then
+                status("No se pudo ajustar el movimiento: " .. tostring(err))
+                command(3)
+            end
+        end
+        local actor = possessed and owner() or bot
+        local profile = possessed and profiles[selected] or botProfile
+        if valid(actor) and profile then
+            if now >= nextIdle then
+                nextIdle = now + 12
+                cue(profile, "idle", actor)
+            end
+            if now >= nextStep and actor:getVelocity():getLength2D() > 25 and not flightOn then
+                nextStep = now + 0.55
+                cue(profile, "step", actor)
+            end
+        end
         if vitals and not vitals.replacing then
             local elapsed = clamp(now - (vitals.lastTick or now), 0, 0.25)
             vitals.lastTick = now
@@ -687,7 +845,9 @@ if SERVER then
                         if not flying then
                             pcall(function() bot:removeGotoPos() bot:faceTowards(target:getPos()) end)
                         end
-                        attack(1)
+                        local row = combat[botProfile.class] or {}
+                        if row.explicit and row.explicit[3] and math.random(1, 5) == 1 then attack(3)
+                        else attack(1) end
                     else
                         if not flying then
                             pcall(function()
@@ -695,7 +855,8 @@ if SERVER then
                                 bot:setGotoPos(target:getPos())
                             end)
                         end
-                        if d <= clamp(botProfile.range, 50, 1500) then attack(2) end
+                        local modes = (combat[botProfile.class] or {}).modes or {}
+                        if modes[2] == "ranged" and d <= clamp(botProfile.range, 50, 1500) then attack(2) end
                     end
                 elseif not flying then
                     pcall(function()
@@ -725,7 +886,14 @@ if SERVER then
         modelIndex, particleIndex, zipIndex, materialIndex =
             catalog.models, catalog.particles, catalog.zips, catalog.materials
     end, status)
-    selectProfile(1)
+    local firstVisible
+    for i, profile in ipairs(profiles) do
+        if not (combat[profile.class] or {}).hidden then
+            firstVisible = firstVisible or i
+            if modelRecord(profile) then selectProfile(i) firstVisible = nil break end
+        end
+    end
+    if firstVisible then selectProfile(firstVisible) end
 else
     if player() == owner() then
         require("data/menu.txt")
@@ -758,6 +926,66 @@ else
         end
     end)
     local emitters = {}
+    local channels, nextSound, soundWarning = {}, 0, false
+    local soundBase = "https://raw.githubusercontent.com/lautaroleonel1012-commits/skibidi_domdom/main/sound/"
+    local function soundUrl(path)
+        return soundBase .. (path:gsub("([^%w%-%._~/])", function(c)
+            return string.format("%%%02X", string.byte(c))
+        end))
+    end
+    local function stopChannel(entry)
+        entry.cancelled = true
+        if entry.sound then pcall(function() entry.sound:stop() end) end
+    end
+    net.receive("npc_sound", function()
+        local path, actor, pos = net.readString(), net.readEntity(), net.readVector()
+        local now = timer.curtime()
+        local ext = path:lower():match("%.([%a%d]+)$")
+        if now < nextSound or #path > 260 or path:find("..", 1, true)
+            or path:sub(1, 1) == "/" or (ext ~= "wav" and ext ~= "mp3" and ext ~= "ogg") then return end
+        nextSound = now + 0.25
+        for _, cached in ipairs(channels) do
+            if cached.path == path and not cached.cancelled then
+                cached.actor, cached.pos, cached.expires = actor, pos, now + 20
+                if not cached.sound then return end
+                local replayed = pcall(function()
+                    cached.sound:setPos(actor and actor:isValid() and actor:getPos() or pos)
+                    cached.sound:setTime(0)
+                    cached.sound:play()
+                end)
+                if replayed then return end
+                stopChannel(cached)
+            end
+        end
+        if #channels >= 4 then
+            stopChannel(channels[1])
+            table.remove(channels, 1)
+        end
+        local entry = {path=path, actor=actor, pos=pos, expires=now + 20}
+        channels[#channels + 1] = entry
+        local ok, err = pcall(function()
+            bass.loadURL(soundUrl(path), "3d noplay noblock", function(sound, code, name)
+                if not sound then entry.cancelled = true return end
+                if entry.cancelled then pcall(function() sound:stop() end) return end
+                entry.sound = sound
+                pcall(function()
+                    sound:setPos(entry.actor and entry.actor:isValid() and entry.actor:getPos() or entry.pos)
+                    sound:setVolume(0.7)
+                    sound:play()
+                end)
+            end)
+        end)
+        if not ok then
+            entry.cancelled = true
+            if not soundWarning then
+                soundWarning = true
+                print("[SHKIBIDI] Permití bass.loadURL para escuchar los sonidos remotos: " .. tostring(err))
+            end
+        end
+    end)
+    hook.add("Removed", "shk_sound_cleanup", function()
+        for _, entry in ipairs(channels) do stopChannel(entry) end
+    end)
     net.receive("effect", function()
         local pcf, id, path, pos = net.readUInt(8), net.readString(), net.readString(), net.readVector()
         if pcf < 1 or pcf > 70 or path == "" or #emitters >= 8 then return end
@@ -787,6 +1015,15 @@ else
     local nextAnimCheck = 0
     hook.add("Think", "shk_visuals", function()
         local now = timer.curtime()
+        for i = #channels, 1, -1 do
+            local entry = channels[i]
+            if entry.cancelled or now >= entry.expires then
+                stopChannel(entry)
+                table.remove(channels, i)
+            elseif entry.sound and entry.actor and entry.actor:isValid() then
+                pcall(function() entry.sound:setPos(entry.actor:getPos()) end)
+            end
+        end
         for i = #emitters, 1, -1 do
             if now >= emitters[i].expires then
                 pcall(function() emitters[i].emitter:destroy() end)

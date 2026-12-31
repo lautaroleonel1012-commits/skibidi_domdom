@@ -3,6 +3,7 @@ local profiles = require("profiles.txt")
 local images = require("menu_images.txt")
 local balance = require("balance.txt")
 local motion = require("motion_speeds.txt")
+local combat = require("combat.txt")
 local statsCache = {}
 local base = "https://raw.githubusercontent.com/lautaroleonel1012-commits/skibidi_domdom/main/materials/entities/"
 local page, focus, applied = 1, 1, 1
@@ -13,8 +14,9 @@ local function rebuild(search)
     query = tostring(search or ""):lower()
     visible = {}
     for i, p in ipairs(profiles) do
-        if query == "" or (p.name or ""):lower():find(query, 1, true)
-            or (p.class or ""):lower():find(query, 1, true) then
+        local hidden = combat[p.class] and combat[p.class].hidden
+        if not hidden and (query == "" or (p.name or ""):lower():find(query, 1, true)
+            or (p.class or ""):lower():find(query, 1, true)) then
             visible[#visible + 1] = i
         end
     end
